@@ -1,0 +1,1201 @@
+cliente_id,frecuencia_compras_mes,ticket_promedio_usd,dias_desde_ultima_compra,num_categorias_distintas,porcentaje_compras_con_descuento,num_devoluciones_año,horas_navegacion_semana,num_reviews_escritos,tasa_abandono_carrito,arquetipo_real
+C0001,0.9,8.38,319,2,0.833,8,29.1,41,0.997,Anomalía: comportamiento bot
+C0002,1.2,44.97,186,2,0.246,1,0.5,0,0.341,Cliente dormido
+C0003,0.6,89.17,17,11,0.729,1,22.9,2,0.583,Explorador indeciso
+C0004,1.9,36.49,60,9,0.262,2,30.0,0,0.677,Explorador indeciso
+C0005,3.8,61.97,54,5,0.772,2,8.8,2,0.539,Cazador de ofertas
+C0006,1.2,100.61,15,3,0.625,1,22.3,2,0.856,Explorador indeciso
+C0007,10.3,65.57,5,11,0.288,2,8.1,27,0.21,Comprador frecuente leal
+C0008,2.9,378.65,3,4,0.073,0,5.6,10,0.243,Cliente premium
+C0009,1.8,74.69,25,4,0.129,1,24.3,6,0.876,Explorador indeciso
+C0010,7.0,73.33,3,5,0.363,0,6.4,17,0.244,Comprador frecuente leal
+C0011,3.2,21.23,30,5,0.905,2,7.8,11,0.527,Cazador de ofertas
+C0012,1.2,5.0,155,4,0.311,1,1.7,1,0.645,Cliente dormido
+C0013,3.8,43.25,16,6,0.588,0,10.8,1,0.495,Cazador de ofertas
+C0014,1.1,48.96,30,2,0.414,1,3.2,0,0.337,Cliente dormido
+C0015,1.1,96.54,286,3,0.813,1,2.0,2,0.218,Cliente dormido
+C0016,3.8,394.88,17,5,0.083,1,8.9,11,0.023,Cliente premium
+C0017,16.3,84.24,5,12,0.429,2,4.9,15,0.158,Comprador frecuente leal
+C0018,4.9,49.17,48,6,0.763,3,8.9,6,0.574,Cazador de ofertas
+C0019,4.7,277.9,66,4,0.008,0,4.1,11,0.105,Cliente premium
+C0020,4.5,34.62,47,8,0.667,2,2.5,7,0.798,Cazador de ofertas
+C0021,13.9,51.65,6,8,0.36,1,0.5,23,0.231,Comprador frecuente leal
+C0022,8.7,105.47,7,7,0.286,2,9.1,18,0.128,Comprador frecuente leal
+C0023,0.6,47.85,132,3,0.209,1,1.2,3,0.198,Cliente dormido
+C0024,1.7,75.65,57,10,0.305,0,14.8,1,0.827,Explorador indeciso
+C0025,0.9,24.77,225,2,0.379,2,1.0,2,0.592,Cliente dormido
+C0026,11.6,65.71,1,8,0.46,1,5.3,10,0.313,Comprador frecuente leal
+C0027,6.8,67.8,89,10,0.372,2,6.4,20,0.102,Comprador frecuente leal
+C0028,3.4,117.72,35,9,0.091,1,6.9,16,0.297,Cliente premium
+C0029,10.9,55.09,1,11,0.354,1,9.5,28,0.056,Comprador frecuente leal
+C0030,1.3,60.21,235,3,0.488,1,2.8,0,0.348,Cliente dormido
+C0031,0.7,94.8,75,7,0.322,1,15.7,3,0.725,Explorador indeciso
+C0032,5.8,29.52,50,3,0.705,3,12.7,2,0.443,Cazador de ofertas
+C0033,6.0,44.72,44,7,0.612,1,7.4,2,0.422,Cazador de ofertas
+C0034,1.2,23.81,1,6,0.8,2,5.6,5,0.494,Cazador de ofertas
+C0035,2.5,16.0,29,5,0.681,4,7.8,8,0.486,Cazador de ofertas
+C0036,1.6,94.34,40,8,0.203,1,16.7,1,0.85,Explorador indeciso
+C0037,2.6,89.61,198,3,0.327,0,4.2,0,0.371,Cliente dormido
+C0038,3.3,36.08,4,9,0.862,2,4.0,5,0.415,Cazador de ofertas
+C0039,12.6,39.39,3,10,0.371,0,10.6,40,0.179,Comprador frecuente leal
+C0040,1.2,65.61,9,6,0.24,1,20.8,1,0.977,Explorador indeciso
+C0041,0.7,49.74,211,1,0.181,0,0.5,1,0.818,Cliente dormido
+C0042,3.9,257.63,16,6,0.027,0,5.5,10,0.25,Cliente premium
+C0043,0.5,44.22,178,3,0.353,0,1.7,1,0.317,Cliente dormido
+C0044,6.8,66.06,1,10,0.244,0,13.1,14,0.319,Comprador frecuente leal
+C0045,13.7,96.06,7,15,0.229,2,8.5,30,0.175,Comprador frecuente leal
+C0046,1.6,35.34,334,3,0.841,0,0.8,2,0.472,Cliente dormido
+C0047,15.1,81.8,7,5,0.52,0,15.3,30,0.226,Comprador frecuente leal
+C0048,0.6,67.9,212,2,0.434,0,1.9,4,0.484,Cliente dormido
+C0049,2.8,109.22,36,5,0.122,1,2.1,18,0.104,Cliente premium
+C0050,12.2,53.15,4,9,0.296,0,8.6,22,0.157,Comprador frecuente leal
+C0051,4.3,272.64,5,8,0.024,1,5.9,9,0.181,Cliente premium
+C0052,3.8,336.65,16,2,0.0,0,6.3,3,0.21,Cliente premium
+C0053,0.7,72.53,22,9,0.303,2,20.0,1,0.77,Explorador indeciso
+C0054,3.7,47.41,3,3,0.832,1,6.8,0,0.469,Cazador de ofertas
+C0055,2.9,35.81,43,9,0.728,2,5.4,5,0.514,Cazador de ofertas
+C0056,1.3,45.57,96,6,0.352,1,14.7,1,0.966,Explorador indeciso
+C0057,3.7,447.02,12,2,0.026,0,2.6,8,0.325,Cliente premium
+C0058,5.3,325.75,51,5,0.179,2,3.2,4,0.267,Cliente premium
+C0059,13.4,52.36,9,11,0.392,1,13.6,32,0.203,Comprador frecuente leal
+C0060,7.5,69.81,6,7,0.336,0,12.4,30,0.202,Comprador frecuente leal
+C0061,3.5,18.48,43,6,0.839,3,3.7,0,0.459,Cazador de ofertas
+C0062,2.1,45.26,32,8,0.384,1,17.3,2,0.792,Explorador indeciso
+C0063,1.3,72.79,46,8,0.411,1,17.0,2,0.605,Explorador indeciso
+C0064,2.5,5.0,38,11,0.252,0,14.5,6,0.569,Explorador indeciso
+C0065,4.5,213.86,25,3,0.119,0,4.6,10,0.099,Cliente premium
+C0066,1.5,43.25,97,1,0.158,0,1.7,0,0.54,Cliente dormido
+C0067,2.4,34.18,53,9,0.608,2,12.1,6,0.573,Cazador de ofertas
+C0068,1.6,64.48,85,11,0.154,0,12.8,9,0.837,Explorador indeciso
+C0069,5.4,79.05,1,6,0.135,2,12.5,36,0.125,Comprador frecuente leal
+C0070,2.1,66.05,80,6,0.274,1,21.2,4,0.73,Explorador indeciso
+C0071,1.0,34.76,142,2,0.401,0,0.5,2,0.0,Cliente dormido
+C0072,0.7,37.25,36,8,0.907,4,5.0,3,0.608,Cazador de ofertas
+C0073,18.0,443.25,1,12,0.083,1,26.2,0,0.017,Anomalía: revendedor
+C0074,0.5,109.76,73,11,0.117,0,20.7,3,0.834,Explorador indeciso
+C0075,14.6,32.57,1,4,0.304,0,8.7,27,0.129,Comprador frecuente leal
+C0076,1.2,13.23,121,4,0.403,0,0.6,0,0.186,Cliente dormido
+C0077,2.6,57.39,58,7,0.425,2,18.8,2,0.616,Explorador indeciso
+C0078,7.5,71.34,5,12,0.279,1,8.2,32,0.223,Comprador frecuente leal
+C0079,1.9,39.62,19,6,0.755,3,7.7,7,0.223,Cazador de ofertas
+C0080,1.7,57.8,50,7,0.767,4,11.6,7,0.605,Cazador de ofertas
+C0081,2.4,43.67,43,3,0.72,4,5.1,5,0.563,Cazador de ofertas
+C0082,1.2,71.32,215,2,0.464,1,0.5,0,0.442,Cliente dormido
+C0083,5.2,57.35,19,7,0.793,2,3.4,0,0.456,Cazador de ofertas
+C0084,8.6,79.99,10,8,0.319,2,11.1,23,0.369,Comprador frecuente leal
+C0085,2.1,77.25,63,2,0.608,0,30.0,0,0.703,Explorador indeciso
+C0086,1.6,38.06,27,7,0.724,1,4.7,4,0.486,Cazador de ofertas
+C0087,11.0,72.25,8,5,0.309,1,16.5,12,0.149,Comprador frecuente leal
+C0088,4.6,5.0,36,6,0.745,3,7.8,1,0.533,Cazador de ofertas
+C0089,0.9,10.61,279,2,0.589,0,1.3,0,0.224,Cliente dormido
+C0090,1.0,66.57,46,9,0.566,2,12.4,0,0.752,Explorador indeciso
+C0091,2.2,211.63,60,6,0.32,0,6.5,3,0.187,Cliente premium
+C0092,6.7,42.2,12,7,0.993,2,12.4,2,0.545,Cazador de ofertas
+C0093,2.8,22.09,45,7,0.796,2,8.1,6,0.662,Cazador de ofertas
+C0094,1.1,42.44,335,2,0.416,1,1.9,0,0.0,Cliente dormido
+C0095,0.5,421.23,11,4,0.215,1,4.6,2,0.037,Cliente premium
+C0096,3.8,33.79,23,5,0.904,4,9.3,4,0.624,Cazador de ofertas
+C0097,5.3,21.67,51,12,0.523,3,2.6,5,0.525,Cazador de ofertas
+C0098,0.8,166.77,16,7,0.217,1,5.9,0,0.216,Cliente premium
+C0099,4.4,74.53,132,3,0.353,0,6.0,5,0.295,Cliente dormido
+C0100,1.7,197.5,41,4,0.245,1,6.2,10,0.264,Cliente premium
+C0101,4.5,34.14,22,4,0.823,1,9.5,10,0.728,Cazador de ofertas
+C0102,9.0,123.64,8,7,0.179,0,9.9,16,0.049,Comprador frecuente leal
+C0103,1.3,83.13,68,7,0.01,1,15.2,1,0.857,Explorador indeciso
+C0104,3.3,349.75,15,3,0.016,0,0.5,12,0.381,Cliente premium
+C0105,9.3,90.58,1,10,0.427,1,8.5,13,0.138,Comprador frecuente leal
+C0106,1.1,267.15,18,6,0.016,0,2.8,15,0.113,Cliente premium
+C0107,3.3,167.78,15,4,0.179,2,9.4,9,0.276,Cliente premium
+C0108,1.8,260.74,38,4,0.063,0,6.6,0,0.28,Cliente premium
+C0109,1.4,66.05,211,1,0.457,1,1.9,4,0.252,Cliente dormido
+C0110,0.5,38.55,74,1,0.445,0,2.4,0,0.356,Cliente dormido
+C0111,2.6,208.72,36,6,0.338,2,3.0,13,0.283,Cliente premium
+C0112,2.3,25.2,73,11,0.389,1,15.3,3,0.83,Explorador indeciso
+C0113,2.9,241.03,19,7,0.0,1,0.8,7,0.157,Cliente premium
+C0114,1.8,78.59,32,2,0.363,0,23.4,1,0.681,Explorador indeciso
+C0115,6.8,92.95,5,8,0.136,2,12.4,36,0.261,Comprador frecuente leal
+C0116,2.8,189.55,20,2,0.255,0,5.9,7,0.258,Cliente premium
+C0117,11.3,82.2,1,5,0.258,2,15.9,28,0.063,Comprador frecuente leal
+C0118,2.6,112.06,100,6,0.33,1,11.0,4,1.0,Explorador indeciso
+C0119,15.0,84.42,7,5,0.371,2,14.4,39,0.045,Comprador frecuente leal
+C0120,4.1,43.58,1,5,0.643,0,8.4,0,0.391,Cazador de ofertas
+C0121,2.1,76.13,81,3,0.077,2,6.1,7,0.581,Explorador indeciso
+C0122,11.8,41.64,5,9,0.277,0,11.5,19,0.268,Comprador frecuente leal
+C0123,3.7,35.59,23,6,0.744,1,5.7,7,0.297,Cazador de ofertas
+C0124,3.1,264.73,5,5,0.149,1,7.6,10,0.279,Cliente premium
+C0125,0.6,31.77,204,1,0.439,1,2.0,0,0.416,Cliente dormido
+C0126,11.3,318.77,9,12,0.693,9,23.2,42,0.317,Anomalía: devoluciones masivas
+C0127,10.9,95.65,5,7,0.094,1,12.6,40,0.185,Comprador frecuente leal
+C0128,5.8,28.6,53,8,1.0,1,6.5,3,0.491,Cazador de ofertas
+C0129,1.2,50.08,122,2,0.165,0,0.8,2,0.158,Cliente dormido
+C0130,1.0,33.45,223,1,0.387,1,1.0,1,0.424,Cliente dormido
+C0131,0.5,106.7,88,8,0.397,0,17.1,2,0.578,Explorador indeciso
+C0132,0.5,5.0,142,1,0.043,0,0.6,0,0.705,Cliente dormido
+C0133,2.4,174.37,1,4,0.078,0,5.6,10,0.232,Cliente premium
+C0134,14.2,92.73,1,12,0.198,1,10.9,26,0.207,Comprador frecuente leal
+C0135,2.2,11.72,40,8,0.561,0,23.4,6,0.713,Explorador indeciso
+C0136,0.7,19.9,124,3,0.233,1,2.0,1,0.345,Cliente dormido
+C0137,3.7,23.64,34,3,0.831,2,8.6,8,0.497,Cazador de ofertas
+C0138,2.1,68.68,101,6,0.06,1,26.5,3,0.776,Explorador indeciso
+C0139,15.0,100.63,2,7,0.346,3,14.0,12,0.159,Comprador frecuente leal
+C0140,5.2,265.11,1,3,0.0,1,2.4,9,0.313,Cliente premium
+C0141,0.7,83.86,208,2,0.324,1,2.7,3,0.405,Cliente dormido
+C0142,0.6,97.06,33,8,0.115,2,25.8,3,0.662,Explorador indeciso
+C0143,2.1,12.49,26,5,0.861,2,8.8,2,0.535,Cazador de ofertas
+C0144,1.3,82.03,40,8,0.084,2,19.5,6,0.776,Explorador indeciso
+C0145,0.9,27.17,37,1,0.652,3,11.0,5,0.656,Cazador de ofertas
+C0146,3.7,293.76,35,3,0.083,1,1.0,2,0.088,Cliente premium
+C0147,5.1,42.85,4,6,0.591,2,10.5,8,0.328,Cazador de ofertas
+C0148,0.8,107.69,166,1,0.844,1,0.5,2,0.236,Cliente dormido
+C0149,1.4,21.81,9,5,0.168,1,21.1,6,0.89,Explorador indeciso
+C0150,5.4,30.54,20,7,0.711,2,4.8,1,0.626,Cazador de ofertas
+C0151,0.5,80.75,22,8,0.754,1,15.7,4,0.738,Explorador indeciso
+C0152,1.8,196.45,14,2,0.0,1,5.6,17,0.133,Cliente premium
+C0153,8.6,88.55,8,11,0.227,2,8.3,27,0.139,Comprador frecuente leal
+C0154,16.5,80.05,2,9,0.302,2,5.2,15,0.202,Comprador frecuente leal
+C0155,2.0,128.81,74,6,0.206,1,16.8,1,0.918,Explorador indeciso
+C0156,0.6,5.0,141,2,0.226,1,0.5,0,0.647,Cliente dormido
+C0157,0.9,40.38,79,4,0.383,2,22.2,2,0.868,Explorador indeciso
+C0158,2.5,36.81,98,6,0.669,2,6.6,3,0.538,Cazador de ofertas
+C0159,3.6,33.59,41,5,0.673,3,0.5,2,0.412,Cazador de ofertas
+C0160,3.8,152.12,1,7,0.055,1,6.6,11,0.048,Cliente premium
+C0161,5.2,201.74,28,2,0.008,0,4.4,7,0.225,Cliente premium
+C0162,1.0,34.52,257,1,0.206,1,0.5,2,0.397,Cliente dormido
+C0163,0.5,67.71,96,12,0.016,0,15.7,3,0.654,Explorador indeciso
+C0164,5.1,46.77,37,6,0.689,0,9.0,5,0.617,Cazador de ofertas
+C0165,0.8,29.2,208,3,0.316,0,1.3,0,0.471,Cliente dormido
+C0166,0.5,95.25,295,1,0.196,1,1.2,1,0.534,Cliente dormido
+C0167,1.3,369.81,23,2,0.183,1,1.8,17,0.266,Cliente premium
+C0168,4.7,19.55,38,5,0.747,3,10.9,4,0.452,Cazador de ofertas
+C0169,0.9,33.8,21,8,0.256,0,19.8,2,0.659,Explorador indeciso
+C0170,0.9,39.57,205,2,0.56,1,0.6,2,0.566,Cliente dormido
+C0171,4.6,38.73,37,8,0.872,1,8.6,0,0.562,Cazador de ofertas
+C0172,3.9,41.9,31,9,0.668,0,10.4,2,0.339,Cazador de ofertas
+C0173,1.0,62.17,341,2,0.333,1,2.5,1,0.401,Cliente dormido
+C0174,1.4,64.73,48,7,0.428,1,21.2,0,0.684,Explorador indeciso
+C0175,4.0,374.25,44,3,0.0,0,8.6,6,0.125,Cliente premium
+C0176,4.1,47.69,1,5,0.851,0,8.7,4,0.756,Cazador de ofertas
+C0177,0.6,5.0,291,3,0.507,0,1.3,2,0.47,Cliente dormido
+C0178,13.7,37.59,20,8,0.468,2,14.8,14,0.312,Comprador frecuente leal
+C0179,2.7,54.4,3,9,0.747,1,6.0,2,0.397,Cazador de ofertas
+C0180,5.1,352.48,17,5,0.005,0,5.3,10,0.19,Cliente premium
+C0181,2.3,28.8,31,6,0.671,3,6.1,1,0.485,Cazador de ofertas
+C0182,6.4,80.48,1,9,0.497,3,3.7,24,0.101,Comprador frecuente leal
+C0183,3.4,36.78,50,5,0.687,3,9.1,0,0.403,Cazador de ofertas
+C0184,4.1,17.64,26,7,0.7,2,7.5,10,0.33,Cazador de ofertas
+C0185,1.3,5.0,162,2,0.335,1,1.8,1,0.305,Cliente dormido
+C0186,2.9,21.95,16,8,0.701,5,9.2,1,0.506,Cazador de ofertas
+C0187,2.7,89.27,46,8,0.285,1,22.4,11,0.823,Explorador indeciso
+C0188,1.4,83.9,44,7,0.285,2,20.2,0,0.656,Explorador indeciso
+C0189,0.8,27.58,250,2,0.111,0,1.9,0,0.454,Cliente dormido
+C0190,3.8,456.09,29,3,0.057,0,4.3,14,0.26,Cliente premium
+C0191,18.6,57.42,3,8,0.311,1,9.5,0,0.185,Comprador frecuente leal
+C0192,0.8,172.28,20,4,0.044,1,3.9,13,0.184,Cliente premium
+C0193,4.6,158.41,4,6,0.114,1,6.4,15,0.256,Cliente premium
+C0194,1.0,105.17,70,9,0.32,1,20.0,2,0.915,Explorador indeciso
+C0195,1.3,58.54,136,3,0.461,1,8.0,2,0.566,Cliente dormido
+C0196,2.1,25.33,16,8,0.83,2,3.9,3,0.46,Cazador de ofertas
+C0197,1.6,37.03,39,6,0.588,3,9.1,2,0.516,Cazador de ofertas
+C0198,8.6,78.74,5,12,0.19,2,9.6,14,0.211,Comprador frecuente leal
+C0199,1.7,22.37,66,5,0.243,2,30.0,0,0.782,Explorador indeciso
+C0200,3.5,283.87,19,5,0.27,1,5.3,4,0.393,Cliente premium
+C0201,9.7,47.13,8,8,0.412,1,13.6,25,0.203,Comprador frecuente leal
+C0202,3.9,25.56,31,6,0.735,2,4.1,4,0.454,Cazador de ofertas
+C0203,5.4,352.09,1,8,0.06,2,5.1,13,0.131,Cliente premium
+C0204,0.5,92.54,3,6,0.3,1,18.7,8,0.887,Explorador indeciso
+C0205,3.5,321.23,1,4,0.092,1,7.1,10,0.17,Cliente premium
+C0206,3.4,294.84,37,5,0.117,1,4.9,10,0.127,Cliente premium
+C0207,4.3,74.09,36,7,0.321,2,16.7,15,0.406,Explorador indeciso
+C0208,1.3,45.63,46,7,0.212,0,28.0,4,0.773,Explorador indeciso
+C0209,1.5,33.05,247,2,0.259,0,1.1,0,0.138,Cliente dormido
+C0210,7.8,58.41,1,12,0.239,2,4.4,23,0.084,Comprador frecuente leal
+C0211,0.7,18.41,270,2,0.975,6,29.8,44,0.98,Anomalía: comportamiento bot
+C0212,9.0,79.97,11,9,0.251,1,6.0,32,0.195,Comprador frecuente leal
+C0213,3.3,49.05,42,7,0.64,1,8.8,2,0.517,Cazador de ofertas
+C0214,4.3,21.2,25,4,0.628,1,4.6,3,0.602,Cazador de ofertas
+C0215,2.3,28.83,31,7,0.39,2,30.0,2,0.75,Explorador indeciso
+C0216,6.4,40.77,4,3,0.739,4,7.4,8,0.592,Cazador de ofertas
+C0217,1.5,40.37,107,5,0.581,1,4.3,1,0.09,Cliente dormido
+C0218,1.9,318.86,2,4,0.08,1,5.3,7,0.046,Cliente premium
+C0219,2.9,52.29,11,5,0.875,2,3.3,6,0.502,Cazador de ofertas
+C0220,12.2,58.06,11,10,0.38,0,9.8,39,0.286,Comprador frecuente leal
+C0221,5.1,48.63,133,7,0.181,0,5.0,10,0.256,Comprador frecuente leal
+C0222,4.8,24.56,45,9,0.731,1,7.9,5,0.512,Cazador de ofertas
+C0223,1.3,58.28,75,4,0.225,1,25.4,4,0.658,Explorador indeciso
+C0224,3.9,36.28,52,6,0.768,3,3.6,3,0.649,Cazador de ofertas
+C0225,0.8,46.07,345,2,0.278,1,1.1,2,0.134,Cliente dormido
+C0226,1.1,59.31,282,3,0.288,1,1.2,2,0.462,Cliente dormido
+C0227,5.2,49.28,12,6,0.828,1,9.4,6,0.671,Cazador de ofertas
+C0228,6.0,21.75,33,8,0.632,1,4.1,8,0.436,Cazador de ofertas
+C0229,4.2,394.16,27,2,0.0,1,3.5,3,0.194,Cliente premium
+C0230,2.7,98.05,40,5,0.369,0,25.6,2,1.0,Explorador indeciso
+C0231,1.0,19.77,241,2,0.868,1,1.1,3,0.069,Cliente dormido
+C0232,9.3,5.0,3,10,0.241,3,10.0,32,0.201,Comprador frecuente leal
+C0233,14.2,58.44,4,9,0.294,2,1.8,22,0.174,Comprador frecuente leal
+C0234,0.9,56.31,53,8,0.175,0,17.2,4,0.816,Explorador indeciso
+C0235,0.9,83.19,182,1,0.388,1,1.9,1,0.139,Cliente dormido
+C0236,1.1,89.02,48,10,0.322,2,18.5,4,0.861,Explorador indeciso
+C0237,2.5,49.98,102,3,0.282,1,25.5,6,0.878,Explorador indeciso
+C0238,1.3,40.87,213,1,0.328,1,0.5,2,0.416,Cliente dormido
+C0239,0.8,14.22,235,1,0.895,6,29.4,43,0.958,Anomalía: comportamiento bot
+C0240,1.9,54.13,1,4,0.533,0,18.1,5,0.978,Explorador indeciso
+C0241,1.9,46.24,42,5,0.567,2,13.7,7,0.676,Cazador de ofertas
+C0242,0.6,81.74,179,3,0.252,0,1.3,3,0.06,Cliente dormido
+C0243,1.9,333.9,40,6,0.039,0,6.9,8,0.088,Cliente premium
+C0244,2.0,47.94,40,3,0.543,3,7.5,0,0.525,Cazador de ofertas
+C0245,0.5,57.07,84,6,0.059,2,25.6,3,0.565,Explorador indeciso
+C0246,0.8,70.44,76,5,0.48,2,7.7,2,0.426,Cliente dormido
+C0247,1.3,44.7,89,10,0.411,1,20.4,1,0.702,Explorador indeciso
+C0248,2.7,38.9,29,7,0.681,3,6.7,5,0.449,Cazador de ofertas
+C0249,1.4,94.04,64,7,0.0,1,17.4,1,0.706,Explorador indeciso
+C0250,10.4,47.47,11,5,0.127,2,14.7,16,0.129,Comprador frecuente leal
+C0251,10.6,148.46,21,6,0.103,2,6.3,26,0.166,Comprador frecuente leal
+C0252,1.3,15.32,203,2,0.244,1,2.4,1,0.723,Cliente dormido
+C0253,4.4,34.17,1,9,0.736,3,5.7,4,0.446,Cazador de ofertas
+C0254,5.1,10.1,36,4,0.634,1,7.5,2,0.621,Cazador de ofertas
+C0255,3.6,51.14,21,6,0.896,3,5.7,4,0.451,Cazador de ofertas
+C0256,2.2,56.35,77,9,0.178,0,9.9,3,0.836,Explorador indeciso
+C0257,6.2,258.92,1,3,0.096,1,6.4,11,0.136,Cliente premium
+C0258,2.4,412.16,23,4,0.184,1,4.9,14,0.454,Cliente premium
+C0259,3.6,173.14,42,3,0.16,0,5.4,10,0.185,Cliente premium
+C0260,2.9,29.08,71,3,0.708,2,7.1,7,0.513,Cazador de ofertas
+C0261,10.8,59.92,5,13,0.397,0,12.4,27,0.116,Comprador frecuente leal
+C0262,13.0,10.55,6,9,0.305,1,9.9,22,0.229,Comprador frecuente leal
+C0263,2.4,350.88,3,4,0.099,0,11.7,6,0.245,Cliente premium
+C0264,3.7,240.14,5,4,0.067,0,7.4,4,0.374,Cliente premium
+C0265,1.3,39.73,189,4,0.435,1,1.9,0,0.51,Cliente dormido
+C0266,5.1,50.39,1,4,0.739,3,6.5,2,0.637,Cazador de ofertas
+C0267,0.5,32.92,189,4,0.5,1,1.2,1,0.139,Cliente dormido
+C0268,17.8,68.45,3,7,0.417,0,9.1,23,0.14,Comprador frecuente leal
+C0269,1.2,78.41,172,3,0.461,0,1.2,1,0.558,Cliente dormido
+C0270,2.8,120.56,31,9,0.384,1,22.0,4,1.0,Explorador indeciso
+C0271,1.2,52.89,197,2,0.347,0,1.6,1,0.332,Cliente dormido
+C0272,1.1,73.73,329,1,0.575,0,2.2,0,0.233,Cliente dormido
+C0273,3.6,5.0,1,9,0.873,4,7.9,0,0.5,Cazador de ofertas
+C0274,1.4,42.04,206,1,0.301,0,1.7,1,0.525,Cliente dormido
+C0275,2.9,9.37,43,12,0.713,0,10.7,2,0.706,Cazador de ofertas
+C0276,1.5,54.44,22,7,0.134,1,14.2,5,0.658,Explorador indeciso
+C0277,1.2,125.74,5,11,0.505,0,30.0,6,0.917,Explorador indeciso
+C0278,5.7,46.61,1,5,0.767,3,10.7,5,0.62,Cazador de ofertas
+C0279,3.2,24.84,39,8,0.716,3,8.1,1,0.519,Cazador de ofertas
+C0280,1.9,82.0,298,2,0.218,1,0.5,1,0.379,Cliente dormido
+C0281,2.4,39.68,49,6,0.696,2,8.0,5,0.683,Cazador de ofertas
+C0282,4.9,43.07,26,4,0.806,3,10.7,5,0.41,Cazador de ofertas
+C0283,2.9,59.71,47,5,0.014,1,15.0,3,0.608,Explorador indeciso
+C0284,2.8,392.04,28,6,0.048,1,3.4,9,0.222,Cliente premium
+C0285,0.7,40.86,219,1,0.419,0,2.8,2,0.611,Cliente dormido
+C0286,0.7,21.16,206,2,0.53,0,0.6,0,0.502,Cliente dormido
+C0287,1.4,49.92,202,3,0.323,2,1.6,0,0.317,Cliente dormido
+C0288,1.7,190.41,93,4,0.217,0,3.8,5,0.204,Cliente premium
+C0289,8.8,86.52,6,11,0.505,2,8.0,31,0.13,Comprador frecuente leal
+C0290,0.5,19.14,299,2,0.267,0,0.9,0,0.172,Cliente dormido
+C0291,0.9,86.35,66,4,0.251,1,17.4,7,0.858,Explorador indeciso
+C0292,9.6,333.4,5,12,0.518,10,22.4,31,0.4,Anomalía: devoluciones masivas
+C0293,4.0,30.91,22,6,0.753,1,10.4,1,0.524,Cazador de ofertas
+C0294,0.7,29.32,167,2,0.356,1,1.7,1,0.214,Cliente dormido
+C0295,1.3,61.5,354,1,0.143,0,2.2,2,0.418,Cliente dormido
+C0296,9.8,186.62,22,15,0.359,1,3.3,14,0.195,Comprador frecuente leal
+C0297,1.0,89.58,53,6,0.31,1,24.7,4,0.855,Explorador indeciso
+C0298,4.0,191.67,31,3,0.16,1,11.5,8,0.389,Cliente premium
+C0299,1.9,60.35,36,9,0.128,2,17.6,6,0.753,Explorador indeciso
+C0300,1.6,27.96,72,7,0.169,0,25.0,0,0.699,Explorador indeciso
+C0301,0.5,80.2,246,2,0.021,0,1.5,4,0.274,Cliente dormido
+C0302,2.0,223.45,28,5,0.018,0,4.4,10,0.199,Cliente premium
+C0303,13.7,87.25,1,7,0.213,1,5.2,11,0.114,Comprador frecuente leal
+C0304,7.3,238.1,6,9,0.739,10,21.9,36,0.556,Anomalía: devoluciones masivas
+C0305,10.0,77.47,29,8,0.301,1,13.6,15,0.374,Comprador frecuente leal
+C0306,2.5,188.34,62,4,0.198,1,3.7,5,0.345,Cliente premium
+C0307,3.4,43.97,23,9,0.79,2,8.4,9,0.378,Cazador de ofertas
+C0308,10.5,92.87,1,9,0.202,1,8.6,34,0.221,Comprador frecuente leal
+C0309,1.4,333.7,11,3,0.122,0,7.2,4,0.138,Cliente premium
+C0310,0.9,76.93,212,2,0.25,0,1.8,4,0.482,Cliente dormido
+C0311,11.8,101.49,5,7,0.241,1,8.7,26,0.222,Comprador frecuente leal
+C0312,1.4,31.02,94,12,0.18,1,16.4,1,0.893,Explorador indeciso
+C0313,2.4,212.34,43,5,0.134,2,2.4,5,0.216,Cliente premium
+C0314,5.6,39.43,21,6,0.758,2,4.0,8,0.678,Cazador de ofertas
+C0315,3.2,65.55,33,12,0.342,2,19.3,2,0.78,Explorador indeciso
+C0316,0.5,21.32,22,6,0.058,0,9.9,0,0.944,Explorador indeciso
+C0317,2.8,164.38,36,4,0.071,1,1.4,16,0.198,Cliente premium
+C0318,0.8,36.02,167,2,0.386,0,1.4,4,0.782,Cliente dormido
+C0319,12.0,84.31,9,7,0.302,1,15.4,10,0.107,Comprador frecuente leal
+C0320,5.3,40.61,33,5,0.831,3,7.8,4,0.741,Cazador de ofertas
+C0321,1.4,41.5,88,1,0.121,0,1.4,2,0.301,Cliente dormido
+C0322,6.1,61.75,15,1,0.854,2,5.4,2,0.5,Cazador de ofertas
+C0323,0.9,64.56,329,2,0.646,1,1.3,2,0.707,Cliente dormido
+C0324,1.3,98.82,115,4,0.512,0,14.3,2,0.762,Explorador indeciso
+C0325,1.2,99.63,199,1,0.12,2,3.3,0,0.269,Cliente dormido
+C0326,1.4,64.06,54,5,0.144,1,25.7,3,0.742,Explorador indeciso
+C0327,2.3,362.51,52,3,0.049,0,8.3,14,0.189,Cliente premium
+C0328,10.3,25.63,11,11,0.59,0,15.1,23,0.244,Comprador frecuente leal
+C0329,0.7,9.97,174,2,0.361,1,1.3,1,0.09,Cliente dormido
+C0330,1.2,22.08,20,10,0.0,0,18.0,8,0.892,Explorador indeciso
+C0331,0.5,12.02,221,4,0.437,0,0.5,2,0.383,Cliente dormido
+C0332,0.5,9.56,137,2,0.312,0,0.5,0,0.842,Cliente dormido
+C0333,2.7,112.67,58,5,0.534,0,11.1,2,0.735,Explorador indeciso
+C0334,4.8,289.21,20,3,0.149,1,4.9,15,0.003,Cliente premium
+C0335,5.3,31.46,53,8,0.686,4,8.1,4,0.562,Cazador de ofertas
+C0336,0.8,51.31,187,1,0.172,0,1.3,0,0.22,Cliente dormido
+C0337,11.1,95.7,1,8,0.242,2,9.8,36,0.233,Comprador frecuente leal
+C0338,0.8,69.78,1,5,0.457,1,14.5,4,0.737,Explorador indeciso
+C0339,0.8,97.39,63,8,0.0,1,21.9,8,0.868,Explorador indeciso
+C0340,3.8,8.72,32,8,0.641,2,5.3,2,0.727,Cazador de ofertas
+C0341,4.7,25.26,4,8,0.705,2,6.2,8,0.652,Cazador de ofertas
+C0342,6.4,37.74,56,4,0.658,1,8.8,4,0.494,Cazador de ofertas
+C0343,4.5,304.31,40,3,0.082,1,8.7,4,0.152,Cliente premium
+C0344,2.3,406.77,4,5,0.253,1,4.9,2,0.064,Cliente premium
+C0345,13.1,51.92,5,14,0.258,2,4.5,34,0.142,Comprador frecuente leal
+C0346,5.8,48.26,42,8,0.552,4,9.2,7,0.596,Cazador de ofertas
+C0347,2.8,261.21,5,7,0.085,1,4.2,6,0.154,Cliente premium
+C0348,4.2,21.32,46,3,0.874,2,3.8,9,0.542,Cazador de ofertas
+C0349,5.2,26.65,61,9,0.818,1,4.9,3,0.557,Cazador de ofertas
+C0350,11.8,61.08,6,12,0.261,0,11.1,19,0.168,Comprador frecuente leal
+C0351,1.3,36.78,191,3,0.269,0,0.5,2,0.749,Cliente dormido
+C0352,1.3,28.34,45,7,0.809,2,11.5,7,0.604,Cazador de ofertas
+C0353,4.6,18.1,57,8,0.846,0,10.5,5,0.357,Cazador de ofertas
+C0354,3.7,39.56,7,4,0.741,3,11.2,6,0.559,Cazador de ofertas
+C0355,1.4,13.32,148,3,0.513,0,1.5,0,0.367,Cliente dormido
+C0356,2.3,143.62,1,4,0.34,1,3.9,6,0.288,Cliente premium
+C0357,3.3,459.11,51,4,0.078,1,2.9,14,0.236,Cliente premium
+C0358,12.3,89.62,8,7,0.083,3,10.9,8,0.123,Comprador frecuente leal
+C0359,0.5,86.87,40,9,0.267,1,16.1,6,0.657,Explorador indeciso
+C0360,2.3,57.7,85,7,0.235,0,18.8,0,0.754,Explorador indeciso
+C0361,3.1,31.67,24,6,0.65,2,12.9,6,0.639,Cazador de ofertas
+C0362,0.7,28.2,198,3,0.38,2,1.7,1,0.401,Cliente dormido
+C0363,12.3,50.79,5,7,0.168,1,10.5,27,0.355,Comprador frecuente leal
+C0364,5.4,22.06,33,11,0.654,1,7.9,1,0.656,Cazador de ofertas
+C0365,2.0,61.58,61,5,0.098,0,23.2,2,0.575,Explorador indeciso
+C0366,2.5,58.98,40,8,0.211,1,20.5,2,0.748,Explorador indeciso
+C0367,1.0,70.39,104,2,0.391,0,0.5,1,0.341,Cliente dormido
+C0368,0.7,31.32,239,1,0.493,1,2.6,0,0.094,Cliente dormido
+C0369,2.5,220.62,28,4,0.084,1,2.2,3,0.098,Cliente premium
+C0370,3.7,33.47,30,9,0.748,3,10.8,6,0.336,Cazador de ofertas
+C0371,11.4,114.09,13,5,0.257,0,13.5,24,0.129,Comprador frecuente leal
+C0372,0.5,31.88,128,2,0.476,0,1.1,0,0.685,Cliente dormido
+C0373,1.8,362.41,38,2,0.009,0,6.4,9,0.279,Cliente premium
+C0374,6.0,24.18,25,6,0.765,1,9.3,8,0.392,Cazador de ofertas
+C0375,3.7,32.43,47,3,0.728,1,7.6,7,0.616,Cazador de ofertas
+C0376,12.2,16.87,7,7,0.22,2,10.9,18,0.128,Comprador frecuente leal
+C0377,1.7,65.05,168,1,0.435,0,0.5,2,0.352,Cliente dormido
+C0378,1.8,49.4,57,8,0.0,1,19.2,3,0.97,Explorador indeciso
+C0379,8.1,42.39,61,8,0.294,3,11.3,25,0.265,Comprador frecuente leal
+C0380,2.0,230.24,5,5,0.184,0,5.7,3,0.17,Cliente premium
+C0381,10.4,77.33,1,10,0.243,1,14.8,21,0.254,Comprador frecuente leal
+C0382,1.3,43.56,227,2,0.181,0,0.9,0,0.309,Cliente dormido
+C0383,3.1,99.67,61,7,0.386,3,22.2,4,0.806,Explorador indeciso
+C0384,2.0,5.0,52,9,0.238,1,23.8,3,0.981,Explorador indeciso
+C0385,1.0,76.66,104,9,0.0,2,17.2,4,0.798,Explorador indeciso
+C0386,9.8,85.34,1,11,0.297,1,9.2,21,0.284,Comprador frecuente leal
+C0387,0.5,44.36,41,11,0.204,2,17.3,4,0.783,Explorador indeciso
+C0388,3.4,38.59,23,8,0.617,1,9.4,8,0.286,Cazador de ofertas
+C0389,9.4,81.14,12,8,0.411,3,6.3,24,0.142,Comprador frecuente leal
+C0390,0.7,93.35,121,1,0.491,0,0.5,3,0.483,Cliente dormido
+C0391,2.0,59.23,10,6,0.701,2,10.4,8,0.693,Cazador de ofertas
+C0392,3.7,28.35,52,5,0.691,2,8.0,5,0.801,Cazador de ofertas
+C0393,3.2,171.25,29,2,0.028,0,4.6,16,0.188,Cliente premium
+C0394,4.0,41.04,21,7,0.733,0,8.0,1,0.342,Cazador de ofertas
+C0395,1.2,81.59,75,4,0.163,2,19.8,4,0.85,Explorador indeciso
+C0396,0.5,51.43,224,2,0.514,0,1.8,2,0.133,Cliente dormido
+C0397,10.2,41.59,12,11,0.036,0,9.5,18,0.074,Comprador frecuente leal
+C0398,5.0,20.7,37,5,0.724,1,7.5,10,0.716,Cazador de ofertas
+C0399,4.6,5.0,8,7,0.619,3,10.7,2,0.434,Cazador de ofertas
+C0400,0.5,72.76,185,1,0.542,1,2.6,0,0.391,Cliente dormido
+C0401,10.2,42.09,63,6,0.248,1,8.4,14,0.234,Comprador frecuente leal
+C0402,17.6,69.93,6,7,0.377,3,4.6,26,0.223,Comprador frecuente leal
+C0403,13.4,44.73,11,7,0.36,2,11.3,23,0.181,Comprador frecuente leal
+C0404,1.6,50.99,48,4,0.415,2,18.8,4,0.59,Explorador indeciso
+C0405,1.9,35.95,88,9,0.444,1,23.4,0,0.903,Explorador indeciso
+C0406,12.3,128.45,3,10,0.204,1,10.9,29,0.206,Comprador frecuente leal
+C0407,1.7,51.24,122,10,0.198,1,21.3,1,0.891,Explorador indeciso
+C0408,4.4,27.58,41,5,0.812,3,7.8,3,0.568,Cazador de ofertas
+C0409,12.9,73.96,9,9,0.395,1,11.5,10,0.0,Comprador frecuente leal
+C0410,2.0,102.44,189,3,0.199,1,3.8,5,0.321,Cliente dormido
+C0411,5.7,56.39,4,8,0.221,1,16.0,27,0.135,Comprador frecuente leal
+C0412,3.3,169.39,23,5,0.26,1,7.8,2,0.257,Cliente premium
+C0413,2.7,28.64,40,4,0.739,3,8.6,8,0.686,Cazador de ofertas
+C0414,0.8,14.69,153,2,0.386,1,1.5,3,0.594,Cliente dormido
+C0415,2.0,420.62,6,3,0.14,0,8.2,11,0.29,Cliente premium
+C0416,3.2,28.29,6,4,0.79,1,10.2,2,0.404,Cazador de ofertas
+C0417,1.2,59.41,150,3,0.224,1,0.5,0,0.457,Cliente dormido
+C0418,4.5,290.78,57,5,0.115,1,5.3,2,0.191,Cliente premium
+C0419,4.0,166.3,20,5,0.563,1,6.9,3,0.639,Cazador de ofertas
+C0420,2.0,127.97,22,6,0.097,0,16.4,5,0.695,Explorador indeciso
+C0421,2.9,233.86,17,6,0.092,0,3.7,14,0.268,Cliente premium
+C0422,16.8,61.13,1,10,0.216,1,9.7,20,0.243,Comprador frecuente leal
+C0423,2.6,41.58,1,10,0.829,3,2.8,2,0.717,Cazador de ofertas
+C0424,0.6,107.72,51,9,0.223,0,24.7,0,0.733,Explorador indeciso
+C0425,14.3,83.98,39,7,0.325,1,9.2,7,0.213,Comprador frecuente leal
+C0426,2.0,42.88,109,11,0.343,1,19.0,5,0.756,Explorador indeciso
+C0427,5.0,45.33,22,7,0.651,3,10.9,9,0.521,Cazador de ofertas
+C0428,4.5,33.76,1,10,0.85,2,7.1,5,0.414,Cazador de ofertas
+C0429,3.1,42.73,38,11,0.56,1,10.6,9,0.477,Cazador de ofertas
+C0430,1.2,64.9,43,7,0.404,1,23.3,3,0.862,Explorador indeciso
+C0431,13.2,28.98,8,11,0.306,0,6.6,30,0.059,Comprador frecuente leal
+C0432,2.8,388.25,51,3,0.097,1,2.5,8,0.201,Cliente premium
+C0433,1.2,169.01,18,4,0.364,1,5.4,6,0.361,Cliente premium
+C0434,1.3,29.54,146,4,0.143,0,12.5,7,1.0,Explorador indeciso
+C0435,12.5,47.37,2,4,0.168,2,17.8,28,0.173,Comprador frecuente leal
+C0436,0.6,69.53,98,3,0.577,0,1.8,3,0.316,Cliente dormido
+C0437,4.1,64.92,28,3,0.71,4,9.1,1,0.468,Cazador de ofertas
+C0438,2.7,265.71,36,4,0.081,1,6.7,7,0.208,Cliente premium
+C0439,2.9,281.9,46,3,0.0,1,0.5,6,0.319,Cliente premium
+C0440,4.0,58.85,33,6,0.684,3,9.4,4,0.455,Cazador de ofertas
+C0441,0.5,42.99,173,1,0.565,1,1.5,0,0.453,Cliente dormido
+C0442,6.1,304.81,38,4,0.093,0,5.7,11,0.315,Cliente premium
+C0443,0.8,29.72,331,2,0.293,1,0.5,0,0.342,Cliente dormido
+C0444,2.9,26.89,37,7,0.827,2,9.6,6,0.574,Cazador de ofertas
+C0445,9.7,57.12,1,10,0.301,1,8.0,26,0.242,Comprador frecuente leal
+C0446,0.8,71.79,93,4,0.717,0,1.4,0,0.352,Cliente dormido
+C0447,1.3,299.07,19,5,0.011,0,0.5,0,0.38,Cliente premium
+C0448,1.0,35.12,103,2,0.4,1,1.3,0,0.123,Cliente dormido
+C0449,1.2,119.32,55,11,0.555,0,17.6,0,0.652,Explorador indeciso
+C0450,12.3,46.49,3,9,0.305,1,9.9,20,0.065,Comprador frecuente leal
+C0451,3.5,45.68,38,7,0.729,2,7.5,6,0.651,Cazador de ofertas
+C0452,3.7,52.28,21,10,0.962,2,9.7,8,0.408,Cazador de ofertas
+C0453,5.8,58.27,55,4,0.7,4,8.7,3,0.636,Cazador de ofertas
+C0454,0.5,28.06,317,2,0.335,1,3.7,1,0.597,Cliente dormido
+C0455,0.6,93.13,280,2,0.564,0,2.9,3,0.234,Cliente dormido
+C0456,10.8,79.87,1,11,0.158,3,4.0,13,0.213,Comprador frecuente leal
+C0457,4.6,42.88,68,8,0.589,4,7.0,4,0.396,Cazador de ofertas
+C0458,11.4,97.55,9,6,0.265,0,11.4,7,0.27,Comprador frecuente leal
+C0459,10.5,114.26,6,7,0.081,0,8.1,17,0.162,Comprador frecuente leal
+C0460,3.9,34.4,15,11,0.743,2,8.1,0,0.459,Cazador de ofertas
+C0461,2.6,267.03,27,7,0.083,1,2.8,12,0.337,Cliente premium
+C0462,9.7,133.25,3,7,0.165,1,4.9,21,0.213,Comprador frecuente leal
+C0463,2.8,32.5,35,3,0.391,1,6.0,5,0.656,Cazador de ofertas
+C0464,1.0,28.81,335,1,0.299,1,0.5,1,0.69,Cliente dormido
+C0465,0.8,50.81,303,2,0.43,1,1.6,4,0.616,Cliente dormido
+C0466,14.7,45.36,8,8,0.302,3,12.8,28,0.333,Comprador frecuente leal
+C0467,1.2,56.78,239,3,0.37,1,2.3,1,0.36,Cliente dormido
+C0468,12.2,45.47,3,8,0.213,0,5.1,3,0.095,Comprador frecuente leal
+C0469,1.5,11.95,22,3,0.715,4,3.9,3,0.806,Cazador de ofertas
+C0470,18.8,64.17,6,5,0.42,1,9.8,7,0.186,Comprador frecuente leal
+C0471,19.4,51.68,1,12,0.156,1,9.8,30,0.229,Comprador frecuente leal
+C0472,5.3,45.78,35,5,0.789,2,7.1,12,0.365,Cazador de ofertas
+C0473,5.6,41.75,3,4,0.867,1,10.9,3,0.567,Cazador de ofertas
+C0474,9.8,100.43,2,8,0.427,1,8.2,8,0.294,Comprador frecuente leal
+C0475,13.4,63.31,8,13,0.284,3,7.9,28,0.219,Comprador frecuente leal
+C0476,3.9,34.58,15,4,0.851,1,4.7,4,0.564,Cazador de ofertas
+C0477,4.8,344.74,27,1,0.031,1,8.0,14,0.041,Cliente premium
+C0478,3.2,218.62,10,2,0.127,1,5.6,13,0.209,Cliente premium
+C0479,11.8,91.92,3,11,0.281,0,8.6,12,0.339,Comprador frecuente leal
+C0480,0.5,180.21,45,3,0.125,0,8.6,7,0.229,Cliente premium
+C0481,1.0,65.54,85,5,0.407,2,26.3,6,0.956,Explorador indeciso
+C0482,1.1,24.89,151,3,0.403,0,2.1,1,0.469,Cliente dormido
+C0483,3.4,20.65,71,6,0.962,4,2.8,2,0.47,Cazador de ofertas
+C0484,1.6,109.63,33,8,0.104,2,19.6,3,0.963,Explorador indeciso
+C0485,11.1,97.39,7,6,0.373,0,9.2,31,0.181,Comprador frecuente leal
+C0486,2.8,33.12,18,11,0.741,4,7.4,5,0.391,Cazador de ofertas
+C0487,12.2,48.56,3,13,0.312,1,6.0,7,0.08,Comprador frecuente leal
+C0488,3.2,72.41,124,9,0.337,1,24.7,7,0.676,Explorador indeciso
+C0489,2.2,59.13,51,5,0.203,3,20.4,0,0.762,Explorador indeciso
+C0490,3.9,293.65,1,4,0.0,1,0.9,11,0.238,Cliente premium
+C0491,3.9,20.2,57,9,0.776,3,10.3,8,0.637,Cazador de ofertas
+C0492,1.8,84.47,63,9,0.261,2,15.5,1,0.801,Explorador indeciso
+C0493,1.7,41.8,21,4,0.695,3,9.8,4,0.624,Cazador de ofertas
+C0494,3.7,45.57,1,7,0.734,1,8.5,3,0.295,Cazador de ofertas
+C0495,1.5,5.0,271,3,0.281,1,0.5,1,0.209,Cliente dormido
+C0496,16.4,89.63,1,10,0.151,0,10.8,26,0.252,Comprador frecuente leal
+C0497,15.2,61.0,1,7,0.41,0,15.2,15,0.22,Comprador frecuente leal
+C0498,2.5,344.94,23,3,0.088,1,2.0,0,0.399,Cliente premium
+C0499,19.4,393.46,3,15,0.178,1,25.6,4,0.078,Anomalía: revendedor
+C0500,1.7,206.84,6,6,0.072,1,10.0,8,0.271,Cliente premium
+C0501,6.1,34.43,41,3,0.775,2,11.7,2,0.521,Cazador de ofertas
+C0502,3.6,40.37,1,8,0.682,3,6.6,4,0.78,Cazador de ofertas
+C0503,5.2,42.37,56,6,0.736,2,10.7,0,0.638,Cazador de ofertas
+C0504,5.9,274.09,20,2,0.149,1,6.6,2,0.235,Cliente premium
+C0505,10.2,101.26,3,11,0.482,1,13.5,26,0.189,Comprador frecuente leal
+C0506,10.7,30.65,2,12,0.309,2,9.1,17,0.314,Comprador frecuente leal
+C0507,10.8,71.03,10,9,0.156,2,8.3,37,0.18,Comprador frecuente leal
+C0508,14.3,103.25,1,10,0.383,0,7.7,15,0.182,Comprador frecuente leal
+C0509,3.7,58.08,37,6,0.84,3,10.4,8,0.623,Cazador de ofertas
+C0510,0.5,37.1,246,3,0.329,1,2.5,1,0.535,Cliente dormido
+C0511,8.8,88.88,6,12,0.348,1,14.2,26,0.185,Comprador frecuente leal
+C0512,2.6,23.93,87,4,0.396,0,5.7,0,0.486,Cliente dormido
+C0513,0.6,12.35,215,2,0.298,1,0.6,1,0.412,Cliente dormido
+C0514,9.5,233.61,14,14,0.696,9,22.7,30,0.529,Anomalía: devoluciones masivas
+C0515,0.5,72.51,25,11,0.239,3,9.4,3,0.972,Explorador indeciso
+C0516,3.6,47.46,58,7,0.943,3,8.9,5,0.396,Cazador de ofertas
+C0517,3.2,74.11,1,8,0.345,1,12.6,9,0.756,Explorador indeciso
+C0518,17.7,100.53,2,9,0.315,3,11.5,23,0.164,Comprador frecuente leal
+C0519,1.2,91.11,70,6,0.306,1,28.6,5,0.946,Explorador indeciso
+C0520,6.8,75.09,1,8,0.317,0,10.8,37,0.144,Comprador frecuente leal
+C0521,4.2,42.32,41,7,0.557,0,13.9,1,0.623,Cazador de ofertas
+C0522,0.9,44.79,122,10,0.511,1,26.3,0,0.82,Explorador indeciso
+C0523,3.2,54.57,15,8,0.614,3,6.8,1,0.524,Cazador de ofertas
+C0524,0.9,89.42,237,2,0.214,1,1.4,0,0.26,Cliente dormido
+C0525,5.0,207.42,84,5,0.162,0,3.4,9,0.152,Cliente premium
+C0526,1.8,187.7,26,4,0.0,1,6.9,13,0.23,Cliente premium
+C0527,0.5,299.23,16,2,0.176,0,7.0,4,0.36,Cliente premium
+C0528,12.3,85.12,9,8,0.245,2,12.1,19,0.243,Comprador frecuente leal
+C0529,1.7,47.32,162,2,0.481,0,1.7,1,0.298,Cliente dormido
+C0530,0.6,26.83,32,5,0.388,2,15.5,2,0.577,Explorador indeciso
+C0531,4.8,39.94,41,7,0.676,3,12.4,3,0.512,Cazador de ofertas
+C0532,15.9,80.27,8,7,0.363,2,8.0,26,0.225,Comprador frecuente leal
+C0533,11.8,68.49,17,6,0.327,2,10.0,23,0.096,Comprador frecuente leal
+C0534,1.1,394.98,27,4,0.022,1,2.1,14,0.473,Cliente premium
+C0535,0.8,59.35,213,2,0.216,0,1.0,0,0.324,Cliente dormido
+C0536,19.6,47.29,5,6,0.252,1,12.6,20,0.172,Comprador frecuente leal
+C0537,7.4,79.57,1,11,0.336,2,6.7,16,0.254,Comprador frecuente leal
+C0538,2.5,63.93,38,12,0.387,0,13.9,6,0.802,Explorador indeciso
+C0539,9.1,76.91,9,9,0.308,2,6.6,28,0.246,Comprador frecuente leal
+C0540,0.9,54.84,120,3,0.44,0,1.3,0,0.34,Cliente dormido
+C0541,2.4,233.84,34,7,0.185,0,16.0,10,0.389,Cliente premium
+C0542,1.3,51.08,198,1,0.13,1,3.1,1,0.151,Cliente dormido
+C0543,0.7,44.36,192,1,0.315,2,2.9,0,0.517,Cliente dormido
+C0544,11.3,40.5,4,10,0.323,1,10.7,28,0.177,Comprador frecuente leal
+C0545,0.5,82.37,105,9,0.199,0,21.5,3,0.853,Explorador indeciso
+C0546,1.2,237.06,33,4,0.002,1,5.0,18,0.175,Cliente premium
+C0547,17.5,395.27,3,12,0.108,1,25.5,5,0.087,Anomalía: revendedor
+C0548,1.4,53.74,36,6,0.168,3,21.5,6,0.741,Explorador indeciso
+C0549,1.6,94.51,40,12,0.192,1,14.6,6,1.0,Explorador indeciso
+C0550,16.2,71.4,1,15,0.346,1,13.3,28,0.285,Comprador frecuente leal
+C0551,0.5,44.32,34,10,0.246,1,29.8,4,0.841,Explorador indeciso
+C0552,3.4,185.76,55,4,0.225,0,8.0,15,0.26,Cliente premium
+C0553,1.8,294.47,1,3,0.167,1,5.3,0,0.161,Cliente premium
+C0554,4.0,235.52,24,6,0.023,2,1.7,6,0.105,Cliente premium
+C0555,2.0,14.28,40,10,0.886,0,12.3,7,0.365,Cazador de ofertas
+C0556,3.1,265.59,6,5,0.133,1,5.3,16,0.138,Cliente premium
+C0557,2.0,76.27,34,10,0.56,0,10.8,4,0.76,Explorador indeciso
+C0558,0.8,9.25,211,2,0.946,7,28.0,46,0.95,Anomalía: comportamiento bot
+C0559,0.8,32.73,143,2,0.238,0,1.8,0,0.559,Cliente dormido
+C0560,1.0,257.0,49,5,0.241,1,11.1,9,0.202,Cliente premium
+C0561,10.3,42.1,7,8,0.318,0,9.1,28,0.228,Comprador frecuente leal
+C0562,1.9,15.4,33,7,0.543,2,12.9,3,0.729,Cazador de ofertas
+C0563,2.9,84.92,38,5,0.454,0,14.9,1,0.814,Explorador indeciso
+C0564,2.0,326.66,25,4,0.122,1,1.7,5,0.249,Cliente premium
+C0565,0.5,85.15,293,2,0.355,0,2.4,0,0.353,Cliente dormido
+C0566,1.3,63.94,120,15,0.119,0,15.2,3,0.907,Explorador indeciso
+C0567,15.5,58.14,7,8,0.329,0,12.2,9,0.034,Comprador frecuente leal
+C0568,3.6,51.88,46,11,0.105,1,22.5,5,0.632,Explorador indeciso
+C0569,4.8,31.2,17,5,0.817,3,8.6,7,0.702,Cazador de ofertas
+C0570,5.3,56.35,50,4,0.66,2,6.6,1,0.497,Cazador de ofertas
+C0571,1.7,62.52,84,9,0.196,1,25.2,4,0.632,Explorador indeciso
+C0572,13.0,84.6,1,9,0.056,1,12.7,20,0.325,Comprador frecuente leal
+C0573,14.7,102.22,9,8,0.391,1,5.7,27,0.192,Comprador frecuente leal
+C0574,1.5,75.76,35,3,0.18,0,16.1,6,0.654,Explorador indeciso
+C0575,4.3,53.59,28,6,0.922,4,8.0,3,0.726,Cazador de ofertas
+C0576,4.0,363.96,40,6,0.087,0,4.5,12,0.103,Cliente premium
+C0577,0.7,27.82,170,2,0.335,1,0.5,0,0.371,Cliente dormido
+C0578,4.0,34.4,33,1,0.938,2,9.7,0,0.493,Cazador de ofertas
+C0579,1.1,58.78,51,7,0.659,0,13.3,4,0.469,Cazador de ofertas
+C0580,0.9,20.13,236,3,0.415,1,0.7,2,0.0,Cliente dormido
+C0581,4.4,194.3,34,3,0.128,1,5.1,20,0.343,Cliente premium
+C0582,7.1,79.57,6,11,0.236,3,8.7,15,0.101,Comprador frecuente leal
+C0583,2.2,69.82,41,10,0.275,0,29.2,3,0.79,Explorador indeciso
+C0584,4.0,226.31,16,3,0.124,1,4.5,2,0.092,Cliente premium
+C0585,1.1,111.47,1,5,0.71,2,14.5,3,0.808,Explorador indeciso
+C0586,2.9,12.01,1,7,0.302,2,22.4,2,0.922,Explorador indeciso
+C0587,1.7,52.81,253,1,0.458,0,1.2,2,0.107,Cliente dormido
+C0588,2.5,64.79,70,6,0.296,0,20.5,4,0.838,Explorador indeciso
+C0589,1.0,328.99,42,4,0.015,1,2.0,7,0.196,Cliente premium
+C0590,2.6,44.67,43,4,0.818,3,12.5,6,0.677,Cazador de ofertas
+C0591,12.4,84.59,14,9,0.434,0,4.1,19,0.052,Comprador frecuente leal
+C0592,4.5,127.22,2,2,0.096,0,8.5,13,0.25,Cliente premium
+C0593,4.2,42.67,37,7,0.891,3,8.2,0,0.478,Cazador de ofertas
+C0594,14.4,85.21,4,4,0.245,2,6.2,27,0.253,Comprador frecuente leal
+C0595,3.4,195.41,54,4,0.068,0,6.6,9,0.21,Cliente premium
+C0596,2.8,75.08,80,8,0.379,1,20.3,3,0.854,Explorador indeciso
+C0597,4.1,38.68,1,5,0.772,1,10.7,0,0.516,Cazador de ofertas
+C0598,4.8,99.87,96,9,0.173,2,14.5,0,0.647,Explorador indeciso
+C0599,1.1,56.47,250,2,0.355,0,3.5,2,0.321,Cliente dormido
+C0600,1.8,60.83,239,1,0.487,0,0.5,0,0.752,Cliente dormido
+C0601,2.9,343.57,4,1,0.131,0,4.8,9,0.225,Cliente premium
+C0602,0.7,54.97,278,1,0.508,0,0.5,2,0.701,Cliente dormido
+C0603,9.7,54.25,1,6,0.283,0,12.9,15,0.405,Comprador frecuente leal
+C0604,0.8,55.49,308,3,0.352,0,2.0,0,0.665,Cliente dormido
+C0605,0.5,67.8,70,13,0.313,0,19.5,11,0.904,Explorador indeciso
+C0606,4.1,25.13,44,3,0.839,2,7.4,0,0.432,Cazador de ofertas
+C0607,0.5,24.38,37,2,0.291,0,2.6,2,0.414,Cliente dormido
+C0608,10.9,60.29,9,7,0.217,2,10.3,26,0.224,Comprador frecuente leal
+C0609,16.6,5.0,9,9,0.018,2,14.0,25,0.227,Comprador frecuente leal
+C0610,1.9,60.21,32,6,0.219,1,20.7,2,0.749,Explorador indeciso
+C0611,2.4,332.32,1,1,0.084,0,8.8,0,0.096,Cliente premium
+C0612,13.0,65.29,2,10,0.26,3,14.7,27,0.21,Comprador frecuente leal
+C0613,1.9,70.34,29,7,0.79,2,5.8,10,0.67,Cazador de ofertas
+C0614,3.7,40.76,85,3,0.55,0,5.7,4,0.53,Cazador de ofertas
+C0615,12.0,93.26,2,13,0.218,1,15.4,24,0.136,Comprador frecuente leal
+C0616,3.2,41.93,1,10,0.81,2,9.7,0,0.692,Cazador de ofertas
+C0617,2.9,421.53,35,3,0.049,2,7.8,8,0.156,Cliente premium
+C0618,0.7,24.22,248,2,0.484,1,2.6,1,0.455,Cliente dormido
+C0619,0.5,97.58,295,2,0.291,0,3.0,1,0.0,Cliente dormido
+C0620,0.6,36.32,120,2,0.368,0,1.2,1,0.282,Cliente dormido
+C0621,14.9,8.86,3,9,0.205,1,16.4,31,0.125,Comprador frecuente leal
+C0622,1.0,54.83,160,3,0.183,1,2.7,1,0.368,Cliente dormido
+C0623,5.1,51.77,24,5,0.654,2,6.3,1,0.777,Cazador de ofertas
+C0624,10.3,84.09,7,8,0.102,2,7.3,24,0.192,Comprador frecuente leal
+C0625,3.0,93.06,5,5,0.0,0,5.8,15,0.142,Cliente premium
+C0626,0.5,110.62,147,9,0.101,0,22.5,7,0.654,Explorador indeciso
+C0627,3.8,26.55,21,6,0.794,2,6.8,4,0.319,Cazador de ofertas
+C0628,0.9,38.12,266,3,0.337,0,2.0,1,0.339,Cliente dormido
+C0629,3.2,276.08,52,5,0.021,1,4.3,3,0.22,Cliente premium
+C0630,0.6,11.25,281,2,0.522,0,0.5,2,0.333,Cliente dormido
+C0631,1.7,80.88,133,6,0.429,1,12.1,5,0.952,Explorador indeciso
+C0632,3.3,11.64,44,10,0.249,2,19.8,3,0.767,Explorador indeciso
+C0633,12.5,94.99,1,5,0.331,1,8.3,23,0.401,Comprador frecuente leal
+C0634,5.0,45.52,80,4,0.602,3,7.8,6,0.606,Cazador de ofertas
+C0635,5.0,18.74,24,6,0.655,1,12.5,1,0.679,Cazador de ofertas
+C0636,2.9,332.55,40,4,0.167,1,7.8,13,0.357,Cliente premium
+C0637,1.6,113.15,1,9,0.094,0,18.2,2,0.736,Explorador indeciso
+C0638,1.0,46.7,258,3,0.05,0,1.7,0,0.636,Cliente dormido
+C0639,5.4,37.98,40,5,0.756,2,8.6,6,0.617,Cazador de ofertas
+C0640,3.7,12.55,1,3,0.812,1,8.9,4,0.542,Cazador de ofertas
+C0641,4.2,234.28,29,5,0.019,1,2.2,3,0.144,Cliente premium
+C0642,2.4,306.94,20,4,0.149,1,4.2,3,0.208,Cliente premium
+C0643,5.4,47.48,34,5,0.761,1,7.4,12,0.572,Cazador de ofertas
+C0644,0.5,37.48,204,1,0.07,0,1.1,0,0.432,Cliente dormido
+C0645,2.2,201.13,12,4,0.0,0,3.6,12,0.235,Cliente premium
+C0646,4.8,105.6,35,6,0.396,1,7.6,4,0.373,Cazador de ofertas
+C0647,1.2,57.32,46,7,0.243,2,11.3,6,0.754,Explorador indeciso
+C0648,4.5,363.13,23,5,0.161,1,3.3,5,0.284,Cliente premium
+C0649,3.9,158.41,17,6,0.114,1,3.9,21,0.098,Cliente premium
+C0650,2.3,5.0,42,5,0.734,0,4.7,3,0.469,Cazador de ofertas
+C0651,6.3,40.89,33,3,0.728,4,8.4,2,0.339,Cazador de ofertas
+C0652,3.0,91.2,45,10,0.09,0,21.7,0,0.796,Explorador indeciso
+C0653,11.1,65.97,3,11,0.377,2,8.8,32,0.071,Comprador frecuente leal
+C0654,3.5,271.2,20,1,0.194,0,6.3,11,0.075,Cliente premium
+C0655,16.5,27.33,3,11,0.486,1,9.0,28,0.249,Comprador frecuente leal
+C0656,4.1,30.87,37,5,0.837,0,6.4,10,0.475,Cazador de ofertas
+C0657,1.1,43.5,221,3,0.241,1,1.2,0,0.234,Cliente dormido
+C0658,0.6,75.35,60,6,0.354,1,19.6,3,0.789,Explorador indeciso
+C0659,5.6,46.93,50,1,0.923,3,15.4,2,0.338,Cazador de ofertas
+C0660,3.5,316.91,15,5,0.087,0,3.8,13,0.032,Cliente premium
+C0661,13.1,87.9,5,12,0.301,2,8.3,7,0.201,Comprador frecuente leal
+C0662,4.6,42.07,11,4,0.821,1,0.5,6,0.426,Cazador de ofertas
+C0663,10.2,60.73,1,9,0.521,0,5.9,12,0.318,Comprador frecuente leal
+C0664,1.0,56.46,222,1,0.272,1,0.5,1,0.241,Cliente dormido
+C0665,0.9,117.47,309,1,0.414,1,0.5,3,0.37,Cliente dormido
+C0666,2.8,17.48,30,7,0.791,1,8.9,9,0.575,Cazador de ofertas
+C0667,0.6,276.74,41,5,0.256,1,8.6,22,0.276,Cliente premium
+C0668,14.6,56.63,1,6,0.236,0,11.4,18,0.37,Comprador frecuente leal
+C0669,2.8,26.79,29,9,0.93,3,6.9,11,0.499,Cazador de ofertas
+C0670,14.5,27.38,1,3,0.394,2,13.1,17,0.135,Comprador frecuente leal
+C0671,0.9,28.81,201,1,0.563,0,2.9,1,0.657,Cliente dormido
+C0672,1.1,36.37,40,11,0.314,0,26.2,1,0.97,Explorador indeciso
+C0673,1.9,257.86,43,7,0.194,1,3.8,8,0.317,Cliente premium
+C0674,4.1,210.15,1,1,0.095,0,6.0,0,0.135,Cliente premium
+C0675,3.6,315.34,14,5,0.065,0,3.7,14,0.172,Cliente premium
+C0676,16.4,23.08,7,9,0.176,1,5.3,18,0.116,Comprador frecuente leal
+C0677,14.2,63.34,4,10,0.2,1,11.1,9,0.165,Comprador frecuente leal
+C0678,2.7,36.86,31,4,0.678,1,9.4,0,0.429,Cazador de ofertas
+C0679,4.7,59.64,37,7,0.822,1,5.1,1,0.39,Cazador de ofertas
+C0680,11.0,46.49,7,10,0.244,3,7.4,21,0.231,Comprador frecuente leal
+C0681,12.4,119.36,1,10,0.301,2,12.5,21,0.194,Comprador frecuente leal
+C0682,1.3,48.51,365,3,0.399,0,1.4,3,0.708,Cliente dormido
+C0683,1.4,40.09,41,10,0.296,0,16.8,2,0.743,Explorador indeciso
+C0684,1.2,154.9,18,4,0.039,1,4.8,11,0.182,Cliente premium
+C0685,1.0,17.07,231,2,0.251,0,1.3,0,0.401,Cliente dormido
+C0686,1.1,44.7,201,1,0.284,0,0.7,1,0.379,Cliente dormido
+C0687,5.4,47.14,27,5,0.576,1,9.0,4,0.559,Cazador de ofertas
+C0688,2.2,22.46,74,4,0.7,0,5.3,7,0.352,Cazador de ofertas
+C0689,4.7,34.99,31,8,0.555,0,8.8,4,0.57,Cazador de ofertas
+C0690,1.7,22.39,32,1,0.72,2,7.1,2,0.43,Cazador de ofertas
+C0691,1.4,48.43,134,4,0.086,2,28.1,4,0.92,Explorador indeciso
+C0692,1.2,30.35,116,10,0.426,0,9.7,0,0.653,Explorador indeciso
+C0693,0.8,11.82,266,3,0.585,1,3.4,2,0.441,Cliente dormido
+C0694,1.3,26.95,89,5,0.524,3,18.8,4,0.652,Explorador indeciso
+C0695,8.2,9.36,15,5,0.665,1,7.1,0,0.59,Cazador de ofertas
+C0696,0.8,48.63,57,10,0.488,1,17.8,0,0.808,Explorador indeciso
+C0697,0.7,70.14,22,7,0.281,0,20.3,5,0.772,Explorador indeciso
+C0698,1.1,5.0,108,2,0.058,0,1.7,2,0.374,Cliente dormido
+C0699,12.3,39.3,1,8,0.084,0,6.8,15,0.34,Comprador frecuente leal
+C0700,11.2,65.81,7,8,0.348,1,10.4,44,0.253,Comprador frecuente leal
+C0701,3.8,145.08,16,6,0.128,0,6.7,18,0.0,Cliente premium
+C0702,4.9,53.64,167,4,0.298,1,2.8,6,0.398,Cliente dormido
+C0703,3.0,30.98,4,5,1.0,3,7.2,2,0.545,Cazador de ofertas
+C0704,0.6,65.0,105,1,0.261,1,2.7,3,0.495,Cliente dormido
+C0705,1.5,76.92,150,4,0.27,1,1.6,0,0.075,Cliente dormido
+C0706,1.2,59.38,250,2,0.229,1,1.9,0,0.6,Cliente dormido
+C0707,1.5,50.49,1,12,0.219,0,24.5,1,0.931,Explorador indeciso
+C0708,4.0,19.12,1,6,0.895,4,9.1,10,0.545,Cazador de ofertas
+C0709,1.2,21.64,16,1,0.265,1,17.9,6,0.944,Explorador indeciso
+C0710,0.5,81.18,209,4,0.273,1,3.9,0,0.058,Cliente dormido
+C0711,4.7,29.77,35,9,0.733,3,9.7,0,0.418,Cazador de ofertas
+C0712,1.0,109.11,211,2,0.502,1,2.9,1,0.355,Cliente dormido
+C0713,4.6,31.0,17,9,0.855,1,9.7,2,0.408,Cazador de ofertas
+C0714,5.0,33.14,44,6,0.616,3,7.9,6,0.577,Cazador de ofertas
+C0715,3.3,25.7,33,7,0.863,1,9.8,5,0.345,Cazador de ofertas
+C0716,4.6,271.61,1,4,0.114,0,5.4,6,0.066,Cliente premium
+C0717,3.5,43.16,14,8,0.963,2,4.0,0,0.643,Cazador de ofertas
+C0718,0.5,48.62,199,1,0.359,0,1.0,0,0.523,Cliente dormido
+C0719,15.9,89.12,2,9,0.264,0,10.6,19,0.104,Comprador frecuente leal
+C0720,14.0,65.08,5,10,0.077,2,8.8,26,0.23,Comprador frecuente leal
+C0721,4.2,267.8,4,6,0.133,0,4.4,24,0.202,Cliente premium
+C0722,18.8,382.01,2,12,0.067,1,25.3,3,0.018,Anomalía: revendedor
+C0723,13.9,99.82,9,9,0.422,1,3.6,17,0.115,Comprador frecuente leal
+C0724,2.8,222.07,38,5,0.099,0,5.7,7,0.176,Cliente premium
+C0725,5.1,56.93,13,6,0.656,2,10.3,4,0.38,Cazador de ofertas
+C0726,10.3,79.03,10,12,0.355,0,5.4,26,0.072,Comprador frecuente leal
+C0727,4.0,26.0,62,7,0.728,3,1.5,0,0.646,Cazador de ofertas
+C0728,6.9,377.59,15,5,0.147,0,1.8,8,0.281,Cliente premium
+C0729,1.2,62.84,261,2,0.387,1,0.8,0,0.433,Cliente dormido
+C0730,4.3,45.8,3,6,0.744,3,6.1,0,0.42,Cazador de ofertas
+C0731,2.6,58.21,36,5,0.737,3,10.8,0,0.746,Cazador de ofertas
+C0732,3.0,32.5,19,9,0.73,2,9.7,2,0.573,Cazador de ofertas
+C0733,1.9,119.3,53,15,0.266,1,18.0,4,0.9,Explorador indeciso
+C0734,1.2,29.52,64,11,0.12,2,21.7,5,0.905,Explorador indeciso
+C0735,0.7,61.49,192,2,0.461,0,2.5,0,0.453,Cliente dormido
+C0736,2.4,191.25,29,4,0.043,0,0.5,13,0.123,Cliente premium
+C0737,2.0,39.65,164,2,0.416,0,0.5,4,0.459,Cliente dormido
+C0738,1.1,78.96,29,2,0.361,1,19.0,0,0.811,Explorador indeciso
+C0739,2.5,277.95,35,3,0.14,0,6.1,0,0.177,Cliente premium
+C0740,3.1,113.9,26,5,0.091,0,2.6,3,0.384,Cliente premium
+C0741,13.2,60.81,4,10,0.503,1,7.3,11,0.188,Comprador frecuente leal
+C0742,2.1,83.82,52,7,0.143,0,20.1,1,0.812,Explorador indeciso
+C0743,12.0,46.43,5,8,0.352,1,5.6,9,0.201,Comprador frecuente leal
+C0744,2.8,5.16,41,10,0.889,2,8.0,7,0.685,Cazador de ofertas
+C0745,2.7,43.48,81,7,0.294,2,8.2,4,0.72,Explorador indeciso
+C0746,13.7,81.05,8,4,0.086,1,9.3,27,0.182,Comprador frecuente leal
+C0747,2.8,62.39,7,9,0.684,4,9.8,1,0.487,Cazador de ofertas
+C0748,3.0,65.47,29,8,0.745,2,6.2,4,0.588,Cazador de ofertas
+C0749,1.6,68.9,24,10,0.3,0,21.0,0,0.604,Explorador indeciso
+C0750,12.9,119.24,4,6,0.134,0,12.2,22,0.12,Comprador frecuente leal
+C0751,3.3,406.01,34,4,0.061,1,4.4,4,0.171,Cliente premium
+C0752,1.1,49.58,65,7,0.43,0,20.4,0,0.751,Explorador indeciso
+C0753,3.6,27.76,36,6,0.862,3,7.9,4,0.467,Cazador de ofertas
+C0754,2.0,54.42,51,10,0.218,0,13.5,3,0.576,Explorador indeciso
+C0755,9.9,65.86,1,6,0.294,0,7.4,16,0.222,Comprador frecuente leal
+C0756,3.7,63.17,1,7,0.0,1,24.0,0,0.744,Explorador indeciso
+C0757,2.3,35.49,33,5,0.794,1,9.5,6,0.2,Cazador de ofertas
+C0758,5.4,19.26,30,8,0.792,2,11.3,2,0.554,Cazador de ofertas
+C0759,1.9,42.79,2,7,0.699,2,4.1,4,0.661,Cazador de ofertas
+C0760,14.2,68.73,1,8,0.529,1,4.9,32,0.326,Comprador frecuente leal
+C0761,2.4,333.15,42,5,0.082,0,6.9,14,0.264,Cliente premium
+C0762,0.6,96.15,65,11,0.356,0,22.3,5,0.734,Explorador indeciso
+C0763,15.2,116.16,4,9,0.237,1,16.0,14,0.105,Comprador frecuente leal
+C0764,1.2,23.11,175,2,0.256,0,1.4,0,0.691,Cliente dormido
+C0765,1.2,48.72,275,2,0.406,0,0.9,3,0.514,Cliente dormido
+C0766,2.3,45.11,77,8,0.383,1,26.0,3,0.78,Explorador indeciso
+C0767,2.0,44.68,71,6,0.744,2,14.1,1,0.574,Cazador de ofertas
+C0768,10.5,79.88,1,9,0.262,0,13.8,19,0.166,Comprador frecuente leal
+C0769,5.3,32.59,2,7,0.772,2,7.9,2,0.623,Cazador de ofertas
+C0770,1.9,45.33,149,7,0.331,2,17.9,3,0.799,Explorador indeciso
+C0771,6.5,62.16,1,13,0.329,0,10.1,1,0.093,Comprador frecuente leal
+C0772,1.5,74.33,1,8,0.302,1,15.9,1,0.779,Explorador indeciso
+C0773,1.4,39.69,87,6,0.227,1,20.6,0,0.772,Explorador indeciso
+C0774,0.7,65.62,21,11,0.382,2,11.9,9,0.611,Explorador indeciso
+C0775,3.0,241.63,18,3,0.216,0,1.7,12,0.178,Cliente premium
+C0776,2.9,33.05,38,7,0.862,3,5.4,5,0.448,Cazador de ofertas
+C0777,2.4,390.65,23,7,0.045,1,4.9,6,0.263,Cliente premium
+C0778,2.6,190.11,26,3,0.189,1,4.6,11,0.1,Cliente premium
+C0779,0.6,58.19,281,1,0.342,0,0.5,3,0.3,Cliente dormido
+C0780,1.1,128.59,135,4,0.359,1,4.2,4,0.33,Cliente dormido
+C0781,3.2,34.9,2,7,0.062,0,8.1,8,0.31,Cliente premium
+C0782,0.5,70.43,56,7,0.602,1,23.6,0,0.68,Explorador indeciso
+C0783,5.8,8.55,54,5,0.823,0,8.0,5,0.689,Cazador de ofertas
+C0784,4.4,122.33,35,4,0.473,1,4.8,6,0.444,Cazador de ofertas
+C0785,1.6,128.94,86,8,0.354,0,14.4,0,1.0,Explorador indeciso
+C0786,10.8,64.09,1,10,0.089,2,10.5,41,0.092,Comprador frecuente leal
+C0787,0.7,60.72,17,6,0.488,2,14.3,2,0.791,Explorador indeciso
+C0788,0.5,55.21,143,1,0.476,1,0.5,0,0.237,Cliente dormido
+C0789,3.9,228.19,26,5,0.185,0,5.4,4,0.119,Cliente premium
+C0790,0.7,48.53,260,3,0.391,1,2.0,4,0.494,Cliente dormido
+C0791,1.6,24.19,41,6,0.892,0,15.1,0,0.307,Cazador de ofertas
+C0792,0.5,23.14,152,2,0.203,1,0.7,0,0.329,Cliente dormido
+C0793,2.1,67.62,44,6,0.37,1,23.1,3,0.898,Explorador indeciso
+C0794,4.0,19.89,63,10,0.798,2,4.1,9,0.559,Cazador de ofertas
+C0795,0.9,72.16,177,3,0.431,0,1.2,5,0.253,Cliente dormido
+C0796,5.6,9.44,49,5,0.729,2,9.7,2,0.636,Cazador de ofertas
+C0797,1.5,324.52,10,6,0.009,1,7.9,0,0.402,Cliente premium
+C0798,1.3,229.73,12,5,0.157,0,4.0,9,0.118,Cliente premium
+C0799,0.5,46.97,21,5,0.919,1,6.0,4,0.6,Cazador de ofertas
+C0800,0.7,44.6,344,3,0.326,0,2.8,1,0.089,Cliente dormido
+C0801,2.2,49.68,32,4,0.831,1,3.8,7,0.486,Cazador de ofertas
+C0802,2.0,173.72,10,6,0.159,1,6.4,6,0.363,Cliente premium
+C0803,2.9,37.23,37,7,0.618,3,5.6,6,0.549,Cazador de ofertas
+C0804,3.4,37.76,14,4,0.635,1,8.7,0,0.544,Cazador de ofertas
+C0805,1.4,65.23,19,8,0.451,1,15.8,0,0.703,Explorador indeciso
+C0806,1.3,60.4,70,7,0.294,1,16.6,5,1.0,Explorador indeciso
+C0807,3.8,46.36,25,9,0.573,1,12.9,2,0.629,Cazador de ofertas
+C0808,2.2,435.41,13,1,0.172,2,9.1,13,0.32,Cliente premium
+C0809,6.1,38.95,32,4,0.751,2,3.9,2,0.511,Cazador de ofertas
+C0810,6.3,65.87,35,5,0.728,3,3.3,2,0.722,Cazador de ofertas
+C0811,11.4,115.91,6,5,0.35,2,9.6,12,0.321,Comprador frecuente leal
+C0812,4.0,241.61,26,6,0.076,0,8.5,8,0.309,Cliente premium
+C0813,1.2,30.91,192,2,0.535,0,1.6,0,0.483,Cliente dormido
+C0814,0.5,52.99,129,2,0.277,1,1.8,3,0.264,Cliente dormido
+C0815,0.8,45.85,241,3,0.33,0,2.9,3,0.486,Cliente dormido
+C0816,3.7,65.04,81,5,0.472,0,3.0,7,0.524,Cliente dormido
+C0817,4.2,229.68,10,6,0.194,1,3.9,7,0.12,Cliente premium
+C0818,2.7,38.26,29,6,0.739,2,10.5,8,0.55,Cazador de ofertas
+C0819,4.5,38.7,52,7,0.512,1,8.4,3,0.607,Cazador de ofertas
+C0820,3.9,427.2,14,3,0.029,1,7.8,5,0.0,Cliente premium
+C0821,0.5,36.35,309,1,0.435,1,1.6,2,0.717,Cliente dormido
+C0822,14.8,26.24,1,8,0.21,1,5.6,24,0.168,Comprador frecuente leal
+C0823,3.2,188.43,19,2,0.143,1,0.9,10,0.194,Cliente premium
+C0824,1.9,13.85,27,5,0.788,3,9.0,5,0.739,Cazador de ofertas
+C0825,3.7,28.25,44,6,0.572,2,10.6,6,0.636,Cazador de ofertas
+C0826,3.3,125.95,117,11,0.287,2,19.5,0,0.98,Explorador indeciso
+C0827,10.4,46.31,17,7,0.312,0,10.4,15,0.145,Comprador frecuente leal
+C0828,3.1,45.94,36,9,0.698,2,7.7,4,0.444,Cazador de ofertas
+C0829,1.1,5.0,90,2,0.582,0,1.6,3,0.779,Cliente dormido
+C0830,3.9,304.57,24,3,0.105,1,5.0,6,0.175,Cliente premium
+C0831,4.7,22.89,32,6,0.871,1,10.3,4,0.729,Cazador de ofertas
+C0832,11.1,126.05,1,8,0.3,0,13.1,29,0.176,Comprador frecuente leal
+C0833,4.9,41.27,56,6,0.709,3,5.6,7,0.68,Cazador de ofertas
+C0834,3.3,49.34,43,7,0.904,2,12.0,1,0.42,Cazador de ofertas
+C0835,1.0,54.05,125,1,0.217,0,0.9,2,0.37,Cliente dormido
+C0836,2.1,53.12,74,9,0.575,1,21.9,0,0.943,Explorador indeciso
+C0837,1.3,63.87,62,8,0.325,0,17.2,3,0.795,Explorador indeciso
+C0838,3.7,64.66,27,9,0.68,2,5.5,7,0.532,Cazador de ofertas
+C0839,0.8,67.88,211,2,0.501,1,1.1,1,0.182,Cliente dormido
+C0840,0.7,98.55,99,10,0.134,2,18.0,2,0.947,Explorador indeciso
+C0841,4.0,36.55,46,8,0.601,3,2.9,6,0.424,Cazador de ofertas
+C0842,1.2,62.21,325,2,0.375,1,1.0,0,0.489,Cliente dormido
+C0843,1.3,33.45,127,4,0.259,0,1.4,1,0.33,Cliente dormido
+C0844,10.2,59.78,66,9,0.487,2,9.7,15,0.273,Comprador frecuente leal
+C0845,4.0,43.21,39,5,0.683,2,5.5,2,0.753,Cazador de ofertas
+C0846,7.1,18.61,59,4,0.732,3,5.5,9,0.559,Cazador de ofertas
+C0847,3.9,16.27,63,5,0.818,3,5.1,4,0.616,Cazador de ofertas
+C0848,5.7,48.85,9,6,0.77,1,15.1,5,0.543,Cazador de ofertas
+C0849,4.1,35.86,36,5,0.832,1,9.3,4,0.49,Cazador de ofertas
+C0850,4.1,36.72,33,8,0.641,2,11.9,0,0.572,Cazador de ofertas
+C0851,1.0,57.31,220,2,0.239,0,2.2,2,0.279,Cliente dormido
+C0852,4.1,38.22,16,6,0.781,3,10.2,1,0.667,Cazador de ofertas
+C0853,0.7,38.52,221,1,0.319,1,0.7,1,0.528,Cliente dormido
+C0854,10.7,9.22,4,8,0.395,2,7.5,18,0.161,Comprador frecuente leal
+C0855,1.0,12.67,148,2,0.405,0,2.0,0,0.63,Cliente dormido
+C0856,0.9,6.29,326,1,0.984,5,29.1,46,0.979,Anomalía: comportamiento bot
+C0857,13.1,85.06,1,9,0.5,3,13.5,25,0.1,Comprador frecuente leal
+C0858,3.9,29.43,52,5,0.865,3,8.7,4,0.529,Cazador de ofertas
+C0859,2.1,60.54,52,8,0.281,0,19.8,6,0.674,Explorador indeciso
+C0860,3.7,40.7,55,3,0.807,3,7.4,4,0.6,Cazador de ofertas
+C0861,0.5,40.69,116,3,0.413,0,1.4,2,0.196,Cliente dormido
+C0862,4.1,271.94,50,4,0.144,1,5.6,4,0.27,Cliente premium
+C0863,2.2,429.78,24,7,0.002,1,10.2,8,0.174,Cliente premium
+C0864,0.8,8.88,267,2,0.881,5,28.4,48,0.962,Anomalía: comportamiento bot
+C0865,2.5,305.92,1,3,0.08,0,9.1,8,0.218,Cliente premium
+C0866,0.5,17.57,272,1,0.283,1,1.5,2,0.104,Cliente dormido
+C0867,13.4,61.95,2,9,0.162,2,14.0,21,0.164,Comprador frecuente leal
+C0868,1.2,32.15,269,1,0.4,0,2.6,1,0.625,Cliente dormido
+C0869,5.3,44.33,4,4,0.681,2,1.9,4,0.587,Cazador de ofertas
+C0870,2.5,282.89,38,5,0.288,1,9.9,7,0.215,Cliente premium
+C0871,0.8,38.86,47,3,0.684,1,5.1,4,0.3,Cazador de ofertas
+C0872,4.4,41.88,37,7,0.978,3,3.3,5,0.687,Cazador de ofertas
+C0873,2.2,266.1,27,4,0.098,0,2.6,7,0.183,Cliente premium
+C0874,1.9,53.72,64,7,0.589,3,20.2,3,0.755,Explorador indeciso
+C0875,3.2,376.2,59,5,0.218,1,5.0,11,0.2,Cliente premium
+C0876,18.5,469.41,2,12,0.148,1,22.7,4,0.05,Anomalía: revendedor
+C0877,0.8,80.77,316,2,0.227,1,1.4,1,0.339,Cliente dormido
+C0878,0.9,57.03,256,3,0.294,2,1.7,0,0.22,Cliente dormido
+C0879,1.5,75.51,51,7,0.543,0,23.4,5,0.611,Explorador indeciso
+C0880,3.3,112.81,21,6,0.538,1,5.5,1,0.482,Cazador de ofertas
+C0881,0.7,31.9,204,2,0.199,1,2.4,1,0.516,Cliente dormido
+C0882,0.6,5.0,183,3,0.269,0,0.5,4,0.549,Cliente dormido
+C0883,2.8,43.87,15,3,0.715,2,2.4,1,0.551,Cazador de ofertas
+C0884,9.2,55.01,45,8,0.359,1,10.4,13,0.194,Comprador frecuente leal
+C0885,13.2,116.1,7,8,0.392,1,8.7,14,0.293,Comprador frecuente leal
+C0886,1.1,93.12,69,11,0.5,1,17.5,6,0.856,Explorador indeciso
+C0887,1.5,61.01,33,10,0.285,1,23.0,6,0.873,Explorador indeciso
+C0888,8.1,101.41,6,8,0.301,0,9.3,16,0.253,Comprador frecuente leal
+C0889,0.9,46.89,254,2,0.227,1,1.5,4,0.542,Cliente dormido
+C0890,2.4,45.17,74,14,0.331,0,22.1,2,0.633,Explorador indeciso
+C0891,3.5,254.38,57,3,0.049,0,5.8,1,0.152,Cliente premium
+C0892,0.8,5.0,164,3,0.409,0,0.8,0,0.334,Cliente dormido
+C0893,14.1,54.33,2,9,0.421,3,4.7,25,0.093,Comprador frecuente leal
+C0894,0.5,79.73,47,3,0.426,2,27.5,4,0.806,Explorador indeciso
+C0895,3.5,21.13,48,5,0.769,0,6.3,7,0.464,Cazador de ofertas
+C0896,13.4,100.82,4,11,0.217,0,10.5,8,0.161,Comprador frecuente leal
+C0897,12.2,76.26,1,9,0.54,2,10.6,18,0.148,Comprador frecuente leal
+C0898,1.4,64.14,299,3,0.448,1,2.4,0,0.13,Cliente dormido
+C0899,1.8,69.68,9,5,0.304,2,8.9,4,0.943,Explorador indeciso
+C0900,2.7,12.97,43,4,1.0,1,4.2,6,0.734,Cazador de ofertas
+C0901,2.9,331.56,15,2,0.084,1,3.7,4,0.216,Cliente premium
+C0902,4.5,36.75,33,9,0.69,2,3.4,0,0.488,Cazador de ofertas
+C0903,3.6,298.81,28,4,0.155,0,1.4,11,0.119,Cliente premium
+C0904,1.2,7.38,260,2,0.511,0,1.6,2,0.281,Cliente dormido
+C0905,0.9,39.93,210,2,0.353,1,1.6,1,0.472,Cliente dormido
+C0906,12.9,88.1,10,10,0.08,1,12.4,17,0.31,Comprador frecuente leal
+C0907,3.7,267.11,6,4,0.032,1,7.0,15,0.237,Cliente premium
+C0908,0.5,54.48,106,9,0.263,0,13.1,6,0.896,Explorador indeciso
+C0909,4.6,74.4,57,7,0.741,0,4.0,8,0.455,Cazador de ofertas
+C0910,2.3,215.96,2,4,0.21,1,5.5,11,0.277,Cliente premium
+C0911,3.0,26.18,45,7,0.516,3,8.3,6,0.564,Cazador de ofertas
+C0912,2.9,42.12,29,5,0.742,4,6.7,3,0.345,Cazador de ofertas
+C0913,1.0,23.1,177,1,0.172,1,2.2,2,0.407,Cliente dormido
+C0914,11.9,79.11,7,9,0.335,3,14.3,0,0.155,Comprador frecuente leal
+C0915,3.0,36.2,17,7,0.764,1,4.8,5,0.404,Cazador de ofertas
+C0916,0.5,54.26,165,2,0.144,0,1.8,2,0.49,Cliente dormido
+C0917,11.2,100.97,5,10,0.308,2,7.6,14,0.129,Comprador frecuente leal
+C0918,3.4,43.66,7,9,0.154,0,8.8,12,0.222,Comprador frecuente leal
+C0919,2.5,77.79,73,11,0.473,2,12.9,1,0.68,Explorador indeciso
+C0920,5.7,30.41,52,7,0.716,3,9.0,7,0.484,Cazador de ofertas
+C0921,5.2,65.23,4,14,0.125,1,16.0,26,0.225,Comprador frecuente leal
+C0922,3.3,246.71,31,4,0.154,1,5.4,1,0.379,Cliente premium
+C0923,1.2,46.52,326,1,0.129,0,0.5,0,0.512,Cliente dormido
+C0924,8.1,307.38,13,11,0.809,10,24.4,46,0.407,Anomalía: devoluciones masivas
+C0925,5.1,19.88,12,7,0.724,2,11.8,2,0.561,Cazador de ofertas
+C0926,12.4,118.09,4,10,0.539,1,16.4,22,0.323,Comprador frecuente leal
+C0927,0.7,27.93,168,2,0.308,2,1.1,2,0.296,Cliente dormido
+C0928,0.7,19.36,348,1,0.855,6,29.8,49,0.99,Anomalía: comportamiento bot
+C0929,1.2,77.98,317,3,0.282,0,2.6,1,0.849,Cliente dormido
+C0930,3.8,339.64,20,3,0.039,0,5.6,8,0.156,Cliente premium
+C0931,2.6,71.98,88,11,0.34,0,21.0,7,0.864,Explorador indeciso
+C0932,1.1,53.68,127,3,0.342,0,18.0,1,0.682,Explorador indeciso
+C0933,4.8,37.12,22,5,0.668,3,7.7,2,0.471,Cazador de ofertas
+C0934,2.6,53.8,35,11,0.231,1,18.1,3,0.611,Explorador indeciso
+C0935,0.7,100.28,285,2,0.83,0,2.7,0,0.356,Cliente dormido
+C0936,0.9,65.45,155,6,0.273,2,14.2,3,0.684,Explorador indeciso
+C0937,11.4,53.83,7,8,0.346,1,8.9,19,0.139,Comprador frecuente leal
+C0938,1.1,28.08,208,4,0.388,1,2.0,1,0.42,Cliente dormido
+C0939,12.8,63.31,5,11,0.277,1,6.6,27,0.17,Comprador frecuente leal
+C0940,17.8,486.45,1,13,0.076,1,25.6,1,0.02,Anomalía: revendedor
+C0941,0.7,114.38,82,9,0.238,1,20.8,4,0.888,Explorador indeciso
+C0942,2.4,69.22,17,7,0.027,2,12.0,4,0.699,Explorador indeciso
+C0943,2.0,445.63,15,6,0.087,1,6.8,14,0.116,Cliente premium
+C0944,1.9,101.44,20,6,0.582,2,7.0,9,0.468,Cazador de ofertas
+C0945,4.1,52.75,53,5,0.806,3,6.4,6,0.773,Cazador de ofertas
+C0946,18.1,400.58,4,13,0.175,0,21.1,0,0.06,Anomalía: revendedor
+C0947,1.1,50.57,19,9,0.741,2,11.5,1,0.431,Cazador de ofertas
+C0948,13.7,86.16,8,10,0.323,1,8.0,25,0.342,Comprador frecuente leal
+C0949,13.0,81.63,9,8,0.28,0,9.3,12,0.032,Comprador frecuente leal
+C0950,1.4,79.07,71,7,0.303,0,22.3,3,1.0,Explorador indeciso
+C0951,4.4,341.14,57,2,0.196,0,3.6,11,0.323,Cliente premium
+C0952,0.8,10.2,335,4,0.191,1,0.5,1,0.725,Cliente dormido
+C0953,0.5,54.68,185,2,0.265,2,0.8,0,0.112,Cliente dormido
+C0954,11.0,230.53,3,10,0.639,10,21.5,32,0.426,Anomalía: devoluciones masivas
+C0955,5.4,30.39,18,9,0.772,3,8.4,2,0.551,Cazador de ofertas
+C0956,8.0,44.44,6,9,0.044,1,14.1,18,0.167,Comprador frecuente leal
+C0957,3.8,48.42,12,5,0.745,0,10.5,1,0.493,Cazador de ofertas
+C0958,5.2,35.25,94,6,0.77,0,6.4,7,0.39,Cazador de ofertas
+C0959,5.9,33.58,23,11,0.789,1,5.9,1,0.662,Cazador de ofertas
+C0960,5.2,8.58,47,6,0.813,2,5.0,0,0.465,Cazador de ofertas
+C0961,0.9,81.68,110,1,0.465,1,1.3,2,0.534,Cliente dormido
+C0962,3.4,48.01,38,6,0.719,3,12.2,3,0.555,Cazador de ofertas
+C0963,0.9,58.27,206,2,0.139,0,1.2,1,0.168,Cliente dormido
+C0964,5.6,45.25,12,9,0.804,2,6.0,5,0.349,Cazador de ofertas
+C0965,1.1,53.92,144,3,0.365,0,1.4,1,0.575,Cliente dormido
+C0966,0.7,14.77,341,4,0.483,0,1.2,3,0.336,Cliente dormido
+C0967,1.6,19.79,57,6,0.939,2,7.9,6,0.229,Cazador de ofertas
+C0968,0.9,81.04,191,2,0.314,1,0.5,1,0.318,Cliente dormido
+C0969,13.2,55.34,1,14,0.18,1,9.3,28,0.217,Comprador frecuente leal
+C0970,0.5,30.69,183,1,0.502,0,0.8,3,0.297,Cliente dormido
+C0971,2.3,102.29,122,6,0.302,1,19.5,1,0.622,Explorador indeciso
+C0972,0.5,78.1,33,9,0.307,2,25.9,4,0.936,Explorador indeciso
+C0973,1.4,58.83,237,3,0.423,1,2.4,3,0.465,Cliente dormido
+C0974,5.6,12.53,62,6,0.485,2,10.0,3,0.636,Cazador de ofertas
+C0975,19.8,412.08,4,12,0.019,1,27.6,5,0.052,Anomalía: revendedor
+C0976,0.5,63.37,44,3,0.459,1,23.7,10,0.758,Explorador indeciso
+C0977,0.5,36.45,258,2,0.307,2,0.5,3,0.192,Cliente dormido
+C0978,13.9,63.67,11,10,0.412,0,9.7,25,0.198,Comprador frecuente leal
+C0979,4.3,21.78,21,5,0.666,2,9.3,7,0.447,Cazador de ofertas
+C0980,1.1,8.68,189,4,0.189,1,1.0,2,0.598,Cliente dormido
+C0981,4.3,33.7,1,4,0.598,0,4.9,7,0.558,Cazador de ofertas
+C0982,1.9,83.15,39,9,0.283,1,19.9,3,0.926,Explorador indeciso
+C0983,5.5,35.6,4,3,0.607,0,8.3,7,0.548,Cazador de ofertas
+C0984,1.2,36.6,73,10,0.218,1,22.7,1,0.706,Explorador indeciso
+C0985,1.1,8.48,158,1,0.319,0,2.2,0,0.116,Cliente dormido
+C0986,5.4,37.05,55,6,0.738,3,5.1,12,0.595,Cazador de ofertas
+C0987,17.0,77.88,7,9,0.177,1,5.8,12,0.212,Comprador frecuente leal
+C0988,2.4,257.12,8,6,0.0,0,4.9,5,0.286,Cliente premium
+C0989,0.8,48.54,116,2,0.541,1,1.3,1,0.505,Cliente dormido
+C0990,4.1,382.21,33,6,0.053,1,7.3,16,0.033,Cliente premium
+C0991,0.5,59.08,365,3,0.177,1,0.5,3,0.228,Cliente dormido
+C0992,14.0,69.61,4,11,0.283,0,12.1,21,0.219,Comprador frecuente leal
+C0993,3.6,269.8,39,5,0.133,0,2.5,15,0.074,Cliente premium
+C0994,10.4,73.34,8,12,0.284,0,4.0,19,0.0,Comprador frecuente leal
+C0995,4.1,336.52,12,1,0.06,2,2.8,4,0.1,Cliente premium
+C0996,2.7,327.58,21,6,0.145,0,5.4,16,0.182,Cliente premium
+C0997,13.0,61.05,3,6,0.309,1,8.9,24,0.24,Comprador frecuente leal
+C0998,0.8,73.72,169,2,0.378,1,1.2,2,0.622,Cliente dormido
+C0999,2.7,82.61,135,7,0.055,2,10.8,1,0.862,Explorador indeciso
+C1000,2.7,30.01,73,6,0.631,2,3.9,0,0.425,Cazador de ofertas
+C1001,3.0,24.49,183,4,0.605,3,3.5,0,0.474,Cliente dormido
+C1002,2.3,15.68,49,3,0.805,4,12.9,6,0.635,Cazador de ofertas
+C1003,2.6,30.99,62,3,0.588,1,8.9,6,0.602,Cazador de ofertas
+C1004,2.9,29.97,1,8,0.626,2,9.9,7,0.337,Cazador de ofertas
+C1005,3.2,53.73,19,5,0.591,1,9.5,5,0.622,Cazador de ofertas
+C1006,1.9,94.5,15,8,0.294,1,22.2,5,0.847,Explorador indeciso
+C1007,0.6,103.93,34,9,0.175,2,14.9,3,0.806,Explorador indeciso
+C1008,8.1,158.91,12,10,0.864,9,22.7,47,0.329,Anomalía: devoluciones masivas
+C1009,0.9,84.46,259,1,0.579,0,1.8,2,0.241,Cliente dormido
+C1010,12.7,37.77,4,8,0.356,2,13.5,15,0.26,Comprador frecuente leal
+C1011,0.8,10.46,286,2,0.222,1,0.5,0,0.137,Cliente dormido
+C1012,4.9,24.77,27,5,0.488,2,7.5,8,0.551,Cazador de ofertas
+C1013,6.5,72.74,1,11,0.27,3,13.7,14,0.018,Comprador frecuente leal
+C1014,11.9,74.16,6,6,0.193,0,12.0,12,0.191,Comprador frecuente leal
+C1015,2.6,254.32,14,5,0.0,0,5.0,8,0.24,Cliente premium
+C1016,0.8,28.67,115,4,0.413,1,4.6,1,0.166,Cliente dormido
+C1017,4.3,37.09,16,8,0.955,1,10.2,0,0.63,Cazador de ofertas
+C1018,8.4,52.43,2,8,0.459,2,10.1,18,0.145,Comprador frecuente leal
+C1019,2.5,287.17,43,3,0.0,0,1.9,1,0.185,Cliente premium
+C1020,9.5,53.43,7,8,0.29,0,18.1,23,0.22,Comprador frecuente leal
+C1021,4.9,16.32,30,3,0.789,0,9.0,0,0.504,Cazador de ofertas
+C1022,1.5,75.38,78,6,0.52,1,17.8,4,0.58,Explorador indeciso
+C1023,0.7,56.34,66,15,0.345,2,26.0,4,0.681,Explorador indeciso
+C1024,2.5,233.98,18,5,0.145,0,7.4,8,0.15,Cliente premium
+C1025,0.8,75.76,132,4,0.224,1,0.5,1,0.376,Cliente dormido
+C1026,6.7,62.06,4,12,0.239,1,10.8,31,0.169,Comprador frecuente leal
+C1027,4.2,250.73,26,6,0.0,1,4.2,3,0.234,Cliente premium
+C1028,2.6,388.08,38,3,0.028,1,4.6,8,0.307,Cliente premium
+C1029,3.0,237.18,1,5,0.153,1,1.1,9,0.268,Cliente premium
+C1030,1.5,71.6,119,9,0.312,1,25.5,1,0.783,Explorador indeciso
+C1031,10.3,69.58,12,5,0.423,0,10.4,20,0.103,Comprador frecuente leal
+C1032,5.4,237.9,40,6,0.064,0,6.9,11,0.059,Cliente premium
+C1033,1.3,76.49,296,2,0.029,0,0.7,1,0.279,Cliente dormido
+C1034,0.5,53.93,356,4,0.625,0,2.4,0,0.44,Cliente dormido
+C1035,10.2,27.39,1,6,0.322,2,3.7,18,0.071,Comprador frecuente leal
+C1036,1.0,66.33,270,3,0.402,0,3.4,0,0.401,Cliente dormido
+C1037,4.7,33.93,1,7,0.565,1,12.1,9,0.404,Cazador de ofertas
+C1038,9.7,33.34,5,5,0.261,1,11.7,38,0.024,Comprador frecuente leal
+C1039,2.7,271.04,23,4,0.087,1,6.9,2,0.095,Cliente premium
+C1040,2.6,30.43,55,4,0.611,3,9.5,2,0.36,Cazador de ofertas
+C1041,12.6,118.77,1,9,0.337,0,10.1,9,0.293,Comprador frecuente leal
+C1042,12.4,41.76,1,11,0.382,1,11.0,24,0.228,Comprador frecuente leal
+C1043,11.0,5.0,3,8,0.178,1,9.8,4,0.197,Comprador frecuente leal
+C1044,0.5,54.79,29,9,0.314,1,17.5,0,0.822,Explorador indeciso
+C1045,2.6,306.42,46,7,0.152,1,4.9,11,0.188,Cliente premium
+C1046,4.3,45.49,1,7,0.583,2,4.5,8,0.411,Cazador de ofertas
+C1047,3.6,334.17,80,4,0.201,0,3.8,4,0.097,Cliente premium
+C1048,1.8,60.76,178,3,0.671,0,0.7,1,0.325,Cliente dormido
+C1049,15.1,74.6,9,10,0.233,2,10.4,22,0.298,Comprador frecuente leal
+C1050,2.6,290.19,24,5,0.041,0,5.6,11,0.233,Cliente premium
+C1051,1.9,75.01,67,4,0.374,1,19.2,6,0.714,Explorador indeciso
+C1052,6.6,27.04,58,7,0.747,3,8.8,5,0.525,Cazador de ofertas
+C1053,2.7,49.44,35,5,0.078,1,21.0,7,0.925,Explorador indeciso
+C1054,4.9,32.18,25,6,0.83,4,9.8,6,0.526,Cazador de ofertas
+C1055,4.5,43.74,41,4,0.849,3,8.6,0,0.536,Cazador de ofertas
+C1056,0.5,6.6,329,2,0.912,8,29.7,45,1.0,Anomalía: comportamiento bot
+C1057,2.2,65.17,36,10,0.404,1,12.7,4,0.798,Explorador indeciso
+C1058,0.6,62.78,111,3,0.384,1,29.8,0,0.993,Explorador indeciso
+C1059,13.1,80.78,7,8,0.479,1,11.5,27,0.317,Comprador frecuente leal
+C1060,2.4,23.76,30,7,0.687,2,9.8,10,0.535,Cazador de ofertas
+C1061,6.3,29.51,8,2,0.685,0,6.1,6,0.505,Cazador de ofertas
+C1062,3.4,14.32,25,6,0.842,1,9.2,4,0.592,Cazador de ofertas
+C1063,2.2,75.17,58,5,0.309,0,17.1,1,0.834,Explorador indeciso
+C1064,3.0,85.58,35,7,0.705,3,8.8,4,0.443,Cazador de ofertas
+C1065,2.0,274.17,20,3,0.069,1,3.5,11,0.231,Cliente premium
+C1066,1.4,93.89,273,3,0.465,2,3.4,2,0.527,Cliente dormido
+C1067,7.9,86.79,2,8,0.522,2,12.0,25,0.167,Comprador frecuente leal
+C1068,4.1,243.9,16,3,0.0,2,3.4,4,0.082,Cliente premium
+C1069,4.7,43.5,43,3,0.796,1,6.2,10,0.52,Cazador de ofertas
+C1070,6.6,29.51,1,10,0.137,2,10.1,20,0.112,Comprador frecuente leal
+C1071,5.2,34.68,53,9,0.87,3,4.9,5,0.477,Cazador de ofertas
+C1072,1.1,38.07,85,7,0.005,1,22.2,6,0.791,Explorador indeciso
+C1073,1.0,43.67,280,3,0.0,1,0.5,0,0.366,Cliente dormido
+C1074,1.5,55.93,60,10,0.238,1,15.9,5,0.73,Explorador indeciso
+C1075,4.0,26.86,55,6,0.744,1,6.1,4,0.532,Cazador de ofertas
+C1076,3.1,43.85,44,4,0.701,0,4.7,2,0.559,Cazador de ofertas
+C1077,1.8,77.6,57,7,0.632,1,16.7,4,0.83,Explorador indeciso
+C1078,0.7,104.54,195,4,0.338,0,4.6,2,0.195,Cliente dormido
+C1079,0.9,95.65,38,6,0.482,2,21.0,5,0.765,Explorador indeciso
+C1080,1.1,79.82,221,3,0.373,1,0.5,1,0.521,Cliente dormido
+C1081,6.0,57.51,1,11,0.114,0,11.8,30,0.167,Comprador frecuente leal
+C1082,1.4,26.65,298,3,0.306,1,2.0,0,0.333,Cliente dormido
+C1083,11.6,50.31,1,13,0.314,2,14.8,19,0.214,Comprador frecuente leal
+C1084,2.4,47.06,24,10,0.631,1,14.4,5,0.787,Cazador de ofertas
+C1085,17.6,50.32,1,8,0.367,1,11.0,33,0.211,Comprador frecuente leal
+C1086,2.5,46.44,17,7,0.731,4,6.7,5,0.623,Cazador de ofertas
+C1087,1.8,36.73,58,5,0.132,2,20.3,4,0.559,Explorador indeciso
+C1088,1.9,233.32,54,5,0.075,1,5.4,0,0.109,Cliente premium
+C1089,5.3,10.59,27,3,0.778,4,6.6,4,0.641,Cazador de ofertas
+C1090,4.9,46.73,82,5,0.893,2,4.3,4,0.55,Cazador de ofertas
+C1091,1.9,52.48,79,7,0.369,1,20.3,5,0.612,Explorador indeciso
+C1092,3.5,15.44,58,3,0.73,3,7.9,1,0.388,Cazador de ofertas
+C1093,0.5,5.0,277,2,0.224,0,1.9,3,0.327,Cliente dormido
+C1094,11.6,64.72,6,7,0.526,1,10.8,24,0.26,Comprador frecuente leal
+C1095,5.6,33.01,16,8,0.964,2,11.7,7,0.477,Cazador de ofertas
+C1096,16.6,54.85,9,13,0.198,1,11.4,15,0.202,Comprador frecuente leal
+C1097,4.2,33.95,3,3,0.807,0,8.6,3,0.707,Cazador de ofertas
+C1098,1.3,27.94,31,10,0.554,2,12.4,2,0.524,Cazador de ofertas
+C1099,4.4,209.54,31,5,0.069,0,5.1,11,0.199,Cliente premium
+C1100,0.9,49.22,247,2,0.31,1,2.5,1,0.457,Cliente dormido
+C1101,11.4,39.81,7,13,0.104,2,1.1,19,0.327,Comprador frecuente leal
+C1102,1.0,79.56,242,1,0.36,0,0.5,2,0.333,Cliente dormido
+C1103,0.9,39.47,124,8,0.44,1,19.1,3,0.933,Explorador indeciso
+C1104,0.8,26.61,297,2,0.197,0,0.5,1,0.364,Cliente dormido
+C1105,2.8,101.63,61,7,0.28,1,28.0,4,0.887,Explorador indeciso
+C1106,11.5,52.71,11,11,0.378,2,9.9,24,0.085,Comprador frecuente leal
+C1107,6.6,66.35,5,8,0.605,1,11.0,10,0.556,Cazador de ofertas
+C1108,10.3,54.38,10,10,0.275,2,2.6,22,0.34,Comprador frecuente leal
+C1109,0.8,49.38,261,2,0.18,0,1.3,2,0.627,Cliente dormido
+C1110,4.1,34.08,44,4,0.852,3,4.0,8,0.818,Cazador de ofertas
+C1111,0.8,202.66,35,4,0.0,1,5.3,4,0.299,Cliente premium
+C1112,20.0,60.63,5,8,0.241,3,7.6,18,0.053,Comprador frecuente leal
+C1113,3.1,48.37,147,7,0.63,1,5.3,3,0.29,Cazador de ofertas
+C1114,2.6,10.66,23,7,0.681,5,10.7,8,0.645,Cazador de ofertas
+C1115,6.1,396.58,38,4,0.111,0,0.7,4,0.195,Cliente premium
+C1116,2.4,39.77,56,11,0.167,2,23.7,4,0.761,Explorador indeciso
+C1117,9.6,84.05,90,9,0.21,2,9.6,17,0.258,Comprador frecuente leal
+C1118,0.7,11.77,230,2,0.066,1,2.5,5,0.33,Cliente dormido
+C1119,1.0,56.79,81,5,0.457,0,16.7,9,0.935,Explorador indeciso
+C1120,9.5,86.55,8,10,0.484,3,8.7,25,0.13,Comprador frecuente leal
+C1121,3.6,316.69,8,5,0.155,1,6.0,3,0.119,Cliente premium
+C1122,1.4,74.9,90,7,0.065,2,25.6,3,0.849,Explorador indeciso
+C1123,1.0,52.79,73,12,0.544,1,22.3,5,0.649,Explorador indeciso
+C1124,2.5,40.79,44,9,0.823,0,16.9,2,0.681,Cazador de ofertas
+C1125,2.8,32.2,1,7,0.58,2,4.3,1,0.689,Cazador de ofertas
+C1126,3.3,46.09,7,4,0.765,3,11.7,2,0.662,Cazador de ofertas
+C1127,3.3,155.67,30,4,0.109,1,5.6,15,0.082,Cliente premium
+C1128,13.6,55.29,9,7,0.461,1,8.3,13,0.106,Comprador frecuente leal
+C1129,8.5,57.19,5,9,0.402,5,11.5,16,0.076,Comprador frecuente leal
+C1130,3.2,37.66,32,8,0.318,0,14.6,8,0.589,Explorador indeciso
+C1131,1.7,67.15,155,1,0.302,2,3.4,1,0.601,Cliente dormido
+C1132,0.8,5.0,146,3,0.343,0,0.8,1,0.454,Cliente dormido
+C1133,2.5,74.0,105,9,0.254,1,22.8,5,0.92,Explorador indeciso
+C1134,3.6,21.76,37,5,0.731,3,5.9,6,0.649,Cazador de ofertas
+C1135,0.5,50.08,363,1,0.354,0,1.6,1,0.605,Cliente dormido
+C1136,4.2,16.16,27,9,0.918,3,4.4,5,0.652,Cazador de ofertas
+C1137,12.2,96.56,4,15,0.232,0,6.4,20,0.042,Comprador frecuente leal
+C1138,1.4,15.76,273,2,0.0,0,0.5,2,0.42,Cliente dormido
+C1139,1.1,24.17,365,2,0.457,0,0.7,3,0.452,Cliente dormido
+C1140,11.3,9.47,4,9,0.251,3,5.9,17,0.108,Comprador frecuente leal
+C1141,0.5,66.66,238,3,0.136,2,0.9,1,0.554,Cliente dormido
+C1142,3.0,34.21,37,6,0.855,1,8.4,5,0.502,Cazador de ofertas
+C1143,2.5,40.83,28,4,0.555,1,2.1,0,0.551,Cliente dormido
+C1144,1.3,69.25,91,6,0.281,1,24.3,3,1.0,Explorador indeciso
+C1145,1.4,90.78,79,7,0.426,1,17.1,1,0.849,Explorador indeciso
+C1146,3.6,211.19,24,5,0.243,1,8.4,1,0.431,Cliente premium
+C1147,7.6,37.75,37,8,0.797,3,6.7,0,0.584,Cazador de ofertas
+C1148,3.3,38.16,62,6,0.888,3,12.9,4,0.837,Cazador de ofertas
+C1149,19.0,107.91,4,8,0.261,2,9.6,19,0.297,Comprador frecuente leal
+C1150,2.7,57.41,115,2,0.451,1,3.7,5,0.239,Cliente dormido
+C1151,13.1,134.26,1,8,0.299,1,13.6,26,0.192,Comprador frecuente leal
+C1152,10.8,165.24,10,9,0.628,9,22.1,39,0.39,Anomalía: devoluciones masivas
+C1153,1.0,74.11,38,7,0.265,0,22.4,4,0.789,Explorador indeciso
+C1154,5.8,13.82,72,3,0.879,2,6.5,3,0.546,Cazador de ofertas
+C1155,1.5,53.46,92,6,0.523,1,20.1,5,0.803,Explorador indeciso
+C1156,16.1,31.93,10,12,0.403,1,7.1,20,0.076,Comprador frecuente leal
+C1157,1.1,57.35,83,8,0.321,2,24.3,3,0.72,Explorador indeciso
+C1158,0.9,88.49,186,3,0.365,1,1.1,1,0.379,Cliente dormido
+C1159,3.4,305.02,20,5,0.154,1,4.4,6,0.063,Cliente premium
+C1160,7.3,86.25,8,12,0.248,1,9.9,36,0.0,Comprador frecuente leal
+C1161,1.2,90.99,247,1,0.468,0,0.5,0,0.118,Cliente dormido
+C1162,1.4,75.19,197,2,0.45,0,2.1,1,0.226,Cliente dormido
+C1163,1.9,16.79,30,8,0.69,1,7.4,6,0.493,Cazador de ofertas
+C1164,0.9,55.98,59,4,0.334,2,21.5,0,0.785,Explorador indeciso
+C1165,3.7,34.38,23,7,0.678,2,0.9,9,0.524,Cazador de ofertas
+C1166,12.9,71.09,8,9,0.476,1,12.3,21,0.222,Comprador frecuente leal
+C1167,12.1,95.96,10,9,0.398,0,12.7,17,0.085,Comprador frecuente leal
+C1168,0.6,48.42,324,1,0.372,0,1.4,0,0.654,Cliente dormido
+C1169,2.9,241.65,51,6,0.36,1,6.4,8,0.247,Cliente premium
+C1170,10.6,69.61,1,9,0.188,1,1.0,13,0.297,Comprador frecuente leal
+C1171,13.9,39.26,12,7,0.509,3,11.8,30,0.0,Comprador frecuente leal
+C1172,4.3,326.43,38,3,0.027,0,3.4,12,0.298,Cliente premium
+C1173,9.1,28.85,6,8,0.521,3,17.0,14,0.226,Comprador frecuente leal
+C1174,4.6,395.56,39,3,0.0,1,5.3,4,0.317,Cliente premium
+C1175,0.8,35.48,57,6,0.716,0,9.4,6,0.336,Cazador de ofertas
+C1176,1.1,15.57,187,4,0.457,0,1.2,1,0.303,Cliente dormido
+C1177,1.1,282.46,5,5,0.154,2,3.7,13,0.336,Cliente premium
+C1178,2.5,97.57,55,2,0.359,2,26.2,4,0.657,Explorador indeciso
+C1179,10.9,39.29,5,9,0.206,2,9.8,31,0.164,Comprador frecuente leal
+C1180,13.1,74.85,1,4,0.297,1,7.1,21,0.199,Comprador frecuente leal
+C1181,3.9,129.76,6,5,0.119,1,9.6,10,0.266,Cliente premium
+C1182,2.4,54.52,81,6,0.023,1,17.6,2,1.0,Explorador indeciso
+C1183,2.9,441.77,26,3,0.186,1,6.8,14,0.135,Cliente premium
+C1184,0.5,115.65,185,2,0.495,2,2.6,0,0.439,Cliente dormido
+C1185,1.0,18.55,311,1,0.285,1,3.5,0,0.28,Cliente dormido
+C1186,4.5,37.77,61,7,0.883,2,5.8,3,0.411,Cazador de ofertas
+C1187,17.9,53.29,9,12,0.385,0,14.9,32,0.228,Comprador frecuente leal
+C1188,0.7,101.92,79,9,0.205,1,14.6,5,0.965,Explorador indeciso
+C1189,5.2,39.19,57,6,0.8,2,7.1,5,0.818,Cazador de ofertas
+C1190,3.1,41.92,34,2,0.771,2,11.9,2,0.281,Cazador de ofertas
+C1191,2.2,35.95,14,5,0.865,3,11.4,5,0.598,Cazador de ofertas
+C1192,15.4,68.62,1,8,0.178,2,12.6,8,0.148,Comprador frecuente leal
+C1193,1.9,83.96,38,9,0.179,0,25.6,6,0.715,Explorador indeciso
+C1194,2.4,43.5,88,10,0.347,2,20.9,4,0.815,Explorador indeciso
+C1195,1.7,82.13,22,5,0.537,0,14.8,3,0.789,Explorador indeciso
+C1196,2.3,51.17,34,6,0.668,1,12.0,5,0.599,Cazador de ofertas
+C1197,2.8,334.92,65,4,0.18,1,3.2,7,0.283,Cliente premium
+C1198,1.1,57.53,176,2,0.149,0,0.5,0,0.342,Cliente dormido
+C1199,1.1,68.21,24,12,0.374,3,19.2,1,1.0,Explorador indeciso
+C1200,11.6,106.09,12,11,0.34,3,9.1,19,0.17,Comprador frecuente leal
